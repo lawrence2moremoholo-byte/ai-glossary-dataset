@@ -1,0 +1,1362 @@
+[
+  {
+    "id": 1,
+    "term_key": "accuracy",
+    "term_english": "Accuracy",
+    "term_isizulu": "Ukunemba",
+    "term_isixhosa": "Ukuchaneka",
+    "term_afrikaans": "akkuraatheid",
+    "definition": {
+      "english": "It is the proportion of all classifications that were correct, whether positive or negative. \nEmails example: In the spam classification example, accuracy measures the fraction of all emails correctly classified.",
+      "isizulu": "Kuyisilinganiso sakho konke ukuhlunga obekunembile, kungakhathaliseki ukuthi kuhle noma kubi. \n Isibonelo sama-imeyili: Esibonelweni sokuhlungwa kukagaxekile, ukunemba kulinganisa ingxenye yawo wonke ama-imeyili ahlungwe ngokunembile.",
+      "isixhosa": "Ngumlinganiselo wazo zonke iindidi zokuhlela ebezichanekile, nokuba bezilungile okanye zingalunganga. \n Umzekelo we-imeyile: Kumzekelo wokuhlelwa kwe-spam, ukuchaneka kulinganisa iqhezu lazo zonke ii-imeyile ezihlelwe ngokuchanekileyo.",
+      "afrikaans": "Dit is die gedeelte van alle klassifikasies wat korrek was, ongeag of dit positief of negatief was. \n E-posvoorbeeld: In die strooiposklassifikasievoorbeeld meet akkuraatheid die breukdeel van alle e-posse wat korrek geklassifiseer is."
+    },
+    "category": "Basic",
+    "source": "Google"
+  },
+  {
+    "id": 2,
+    "term_key": "active_learning",
+    "term_english": "Active learning",
+    "term_isizulu": "Ukufunda okusebenzayo",
+    "term_isixhosa": "Ukufunda ngokusebenza",
+    "term_afrikaans": "aktiewe leer",
+    "definition": {
+      "english": "A special case of machine learning in which a learning algorithm can interactively query a human user (or some other information source), to label new data points with the desired outputs.",
+      "isizulu": "Isimo esikhethekile sokufunda ngomshini lapho i-algorithm yokufunda ingabuza ngokuxhumana nomsebenzisi ongumuntu (noma omunye umthombo wolwazi), ukulebula amaphoyinti edatha amasha ngemiphumela efiselekayo.",
+      "isixhosa": "Imeko ekhethekileyo yokufunda koomatshini apho i-algorithm yokufunda inokubuza ngokudibeneyo kumsebenzisi ongumntu (okanye omnye umthombo wolwazi), ukulebheyila amanqaku amatsha edatha kunye neziphumo ezifunwayo.",
+      "afrikaans": "’n Spesiale geval van masjienleer waarin ’n leeralgoritme interaktief navraag by ’n menslike gebruiker (of ’n ander inligtingbron) kan doen om nuwe datapunte met die verlangde uitsette te etiketteer."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 3,
+    "term_key": "ai_alignment",
+    "term_english": "AI alignment",
+    "term_isizulu": "Ukuqondanisa kwe-AI",
+    "term_isixhosa": "Ulungelelwaniso lweAI",
+    "term_afrikaans": "KI-belyning",
+    "definition": {
+      "english": "Aims to steer AI systems toward a person's or group's intended goals, preferences, and ethical principles. An AI system is considered aligned if it advances the intended objectives. A misaligned AI system pursues unintended objectives.",
+      "isizulu": "Imigomo yokuqondisa amasistimu we-AI emigomweni ehloselwe umuntu noma iqembu, okuncanyelwayo, nemithetho yokuziphatha. Isistimu ye-AI ibhekwa njengeqondanisiwe uma ithuthukisa imigomo ehlosiwe. Isistimu ye-AI engaqondanisiwe kahle iya emigomweni engahlosiwe.",
+      "isixhosa": "Ijolise ekuqhubeni iinkqubo ze-AI ukuya kwiinjongo ezijoliswe kumntu okanye iqela, ukhetho, nemigaqo yokuziphatha. Inkqubo ye-AI ithathwa njengelungelelanisiweyo ukuba iqhubela phambili iinjongo ekujoliswe kuzo. Inkqubo ye-AI engalunganga ilandela iinjongo ezingalindelekanga.",
+      "afrikaans": "Dit is daarop gemik om AI-stelsels in die rigting van ’n persoon of groep se bedoelde doelwitte, voorkeure en etiese beginsels te stuur. ’n AI-stelsel word as gerig beskou as dit die bedoelde doelwitte bevorder. ’n Wangerigte AI-stelsel streef onbedoelde doelwitte na."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 4,
+    "term_key": "algorithmic_bias",
+    "term_english": "Algorithmic bias",
+    "term_isizulu": "Ukuchema ngokwe-algorithmic",
+    "term_isixhosa": "Ukuthatha icala kwealgorithm",
+    "term_afrikaans": "algoritmesydigheid",
+    "definition": {
+      "english": "A systematic and repeatable errors in a computer system that create \"unfair\" outcomes, such as \"privileging\" one category over another in ways different from the intended function of the algorithm.",
+      "isizulu": "Amaphutha wesistimu naphindekayo kusistimu yekhompyutha asungula imiphumela \"engafanele\", \"njengokuphakamisa\" isigaba esithile ngaphezu kwesinye ngezindlela ezihlukile emsebenzini obuhlosiwe we-algorithm.",
+      "isixhosa": "Iimpazamo ezicwangcisiweyo neziphindaphindwayo kwinkqubo yekhompyutha edala iziphumo \"ezingalunganga\", ezifana \"nokubeka phambili\" olunye udidi ngaphezulu kolunye ngeendlela ezahlukileyo kumsebenzi ocetyiweyo we-algorithm.",
+      "afrikaans": "’n Sistematiese en herhaalbare fout in ’n rekenaarstelsel wat “onregverdige” uitkomste skep, soos om een kategorie bo ’n ander te “bevoordeel” op maniere wat van die bedoelde funksie van die algoritme afwyk."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 5,
+    "term_key": "algorithmic_transparency",
+    "term_english": "Algorithmic transparency",
+    "term_isizulu": "Ukungafihlwa ngokwe-algorithmic",
+    "term_isixhosa": "Ukubonakala kwealgorithm",
+    "term_afrikaans": "algoritmedeursigtigheid",
+    "definition": {
+      "english": "The principle that the factors that influence the decisions made by algorithms should be visible, or transparent, to the people who use, regulate, and are affected by systems that employ those algorithms.",
+      "isizulu": "Umthetho wokuthi izici ezinegalelo ezinqumweni ezenziwa ama-algorithms kufanele zibonakale, noma zingafihleki, kubantu abasebenzisa, baqondise, futhi bathintwe amasistimu asebenzisa lawo ma-algorithm.",
+      "isixhosa": "Umgaqo wokuba izinto ezichaphazela izigqibo ezenziwe ziialgorithm kufuneka zibonakale, okanye zibe lubala kubantu abazisebenzisayo, abazilawulayo, nabachaphazelekayo ziinkqubo ezisebenzisa ezo zixhobo.",
+      "afrikaans": "Die beginsel dat die faktore wat die besluite beïnvloed wat deur algoritmes geneem word, sigbaar, of deursigtig, moet wees vir die mense wat stelsels wat daardie algoritmes benut, gebruik en reguleer en daardeur geraak word."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 6,
+    "term_key": "artificial_intelligence_ai",
+    "term_english": "Artificial Intelligence (AI)",
+    "term_isizulu": "Ubuhlakani Bokwakhiwe",
+    "term_isixhosa": "Ubungqondi bekhompyutha (AI)",
+    "term_afrikaans": "kunsmatige intelligensie (KI)",
+    "definition": {
+      "english": "In its broadest sense, is intelligence exhibited by machines, particularly computer systems. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
+      "isizulu": "Ngomqondo obanzi, ukuhlakanipha okubonakaliswa imishini, ikakhulu amasistimu ekhompyutha. Iyinkundla yocwaningo lwesayensi yekhompyutha esungula futhi icwaninge izindlela nesofthiwe evumela imishini ukuba ibone indawo futhi isebenzise ukufunda nokuhlakanipha ukuze ithathe izinyathelo ezikhuphula amathuba ayo okufinyelela imigomo ebekiwe.",
+      "isixhosa": "Xa ichazwa ngeyona ndlele igabalala, bubukrelekrele obubonakaliswa ngoomatshini, ingakumbi iinkqubo zekhompyutha. Licandelo lophando kwisayensi yekhompyutha ephuhlisa ize ifunda iindlela nesoftware eyenza ukuba oomatshini babone okuwungqongileyo kwaye usebenzise ukufunda nobukrelekrele ukuthatha iintshukumo ezandisa amathuba awo okufikelela kwiinjongo ezichaziweyo.",
+      "afrikaans": "Dit is in die wydste betekenis intelligensie wat deur masjiene, veral rekenaarstelsels, getoon word. Dit is ’n navorsingsveld in rekenaarwetenskap wat studiemetodes en sagteware ontwikkel wat dit vir masjiene moontlik maak om hul omgewing waar te neem en leer en intelligensie te gebruik om handelinge uit te voer wat hul kans so groot moontlik maak om gedefinieerde doelwitte te bereik."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 7,
+    "term_key": "artificial_neural_network_ann",
+    "term_english": "Artificial Neural Network (ANN)",
+    "term_isizulu": "Ubuxhakaxhaka Bokunikezelana Obakhiwe",
+    "term_isixhosa": "INethiwekhi yeNgqondo Eyenziweyo (ANN)",
+    "term_afrikaans": "kunsmatige neurale netwerk (KNN)",
+    "definition": {
+      "english": "In machine learning, a neural network (also artificial neural network or neural net, abbreviated ANN or NN) is a model inspired by the structure and function of biological neural networks in animal brains. An ANN consists of connected units or nodes called artificial neurons, which loosely model the neurons in the brain.",
+      "isizulu": "Ekufundeni komshini, ineural network (ebizwa nangokuthi yi-artificial neural network noma ineural net, enesifinyezo esithi ANN noma NN) iyimodeli esekelwa ukwakheka nokusebenza kwamabiological neural network ebuchosheni bezilwane. I-ANN iqukethe amayunithi noma amanodi axhumene abizwa ngokuthi ama-artificial neuron, alingisa amaneuron asebuchosheni.",
+      "isixhosa": "Ekufundweni koomatshini, i-neural nethwekhi (ne-artificial neural nethwekhi okanye i-neural net, i-ANN xa ifinyeziwe okanye i-NN) yimodeli engumzekelo ekhuthazwa sisakhiwo nomsebenzi we-biological neural networks kubuchopho bezilwanyana. I-ANN iqulathe iiyunithi ezidityanisiweyo okanye iindawo ezibizwa ngokuba zii-neuron ezenziweyo, ezibonisa ngokukhululekileyo imithambo-luvo ebuchotsheni.",
+      "afrikaans": "In masjienleer is ’n neurale netwerk (ook kunsmatige neurale netwerk of neurale net, afgekort as KNN of NN) ’n model wat geïnspireer is deur die struktuur en funksie van biologiese neurale netwerke in die breine van diere. ’n KNN bestaan uit gekoppelde eenhede of nodusse genaamd kunsmatige neurone, wat losweg na die neurone in die brein gemodelleer is."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 8,
+    "term_key": "autonomous_vehicles",
+    "term_english": "Autonomous Vehicles",
+    "term_isizulu": "Izimoto Ezizishayelayo",
+    "term_isixhosa": "Izithuthi ezizilawulayo",
+    "term_afrikaans": "outonome voertuig",
+    "definition": {
+      "english": "Refers to a car that is capable of operating with reduced or no human input. \nSynonyms: self-driving car, driverless car, robotaxi, robotic car or robo-car.",
+      "isizulu": "Zibhekisela emotweni ekwazi ukuhamba ngokuqondisa okuncane komuntu noma ngaphandle kwako. \n Amagama afanayo: imoto ezishayelayo, imoto engenamshayeli, irobotaxi, imoto eyirobhothi noma irobo-car.",
+      "isixhosa": "Ibhekisa kwimoto ekwaziyo ukusebenza ngegalelo lomntu elinciphileyo okanye kungekho galelo lomntu. \n Izithethantonye: imoto eziqhubayo, imoto engenamqhubi, i-robotaxi, imoto yerobhothi okanye i-robo-car.",
+      "afrikaans": "Dit verwys na ’n motor wat in staat is om met verminderde of geen menslike insette nie te werk. \n Sinonieme: selfbestuurmotor, bestuurderlose motor, robottaxi, robotiese motor of robotmotor."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 9,
+    "term_key": "biasvariance_tradeoff",
+    "term_english": "Bias-variance tradeoff",
+    "term_isizulu": "Ilumbanisamaphutha",
+    "term_isixhosa": "Ukuthatha icala kwiyantlukwano yorhwebo",
+    "term_afrikaans": "sydigheid-variansie-afruiling",
+    "definition": {
+      "english": "Describes the relationship between a model's complexity, the accuracy of its predictions, and how well it can make predictions on previously unseen data that were not used to train the model.",
+      "isizulu": "Ichaza ubuhlobo phakathi kobunkimbinkimbi bemodeli, ukunemba kokuqagela kwayo, nendlela ekwazi ukuqagela kahle ngayo kudatha engakaze ibonwe ngaphambilini engazange isetshenziswe ekuqeqesheni leyo modeli.",
+      "isixhosa": "Ichaza unxulumano phakathi kokuntsokotha kwemodeli, ukuchaneka koqikelelo lwayo, nendlela enokwenza ngayo uqikelelo kwidatha ebingabonwa ngaphambili engazange isetyenziswe ekuqeqesheni imodeli.",
+      "afrikaans": "Dit beskryf die verhouding tussen ’n model se kompleksiteit, die akkuraatheid van die voorspellings daarvan, en hoe goed dit voorspellings kan doen op grond van data wat nie vroeër gesien is nie en nie gebruik is om die model op te lei nie."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 10,
+    "term_key": "chatbot",
+    "term_english": "Chatbot",
+    "term_isizulu": "Ifuzelankulumo",
+    "term_isixhosa": "Ichatbot",
+    "term_afrikaans": "kletsbot",
+    "definition": {
+      "english": "A software application or web interface that is designed to mimic human conversation through text or voice interactions. Also spelled as chat bot.",
+      "isizulu": "I-application yesofthiwe noma isixhumi esibonakalayo sewebhu esiklanyelwe ukulingisa ingxoxo yabantu ngombhalo noma ngokuxhumana ngezwi. Iphinde ibhalwe nangokuthi chat bot.",
+      "isixhosa": "Iaplikheyshini yesoftware okanye ujongano lwewebhu eyilelwe ukulinganisa incoko yabantu ngokubhaliweyo okanye ukusetyenziswa kwelizwi. Ikwapelwe ngokuthi chat bot.",
+      "afrikaans": "’n Sagtewareapp of webkoppelvlak wat ontwerp is om menslike gesprek deur teks- of steminteraksies na te boots. In Engels gespel as “chatbot” of “chat bot”."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 11,
+    "term_key": "computer_vision",
+    "term_english": "Computer vision",
+    "term_isizulu": "Umbono wekhompyutha",
+    "term_isixhosa": "Umbono wekhompyutha",
+    "term_afrikaans": "rekenaarvisie",
+    "definition": {
+      "english": "An interdisciplinary field that deals with how computers can be made to gain high-level understanding from digital images or videos. From the perspective of engineering, it seeks to automate tasks that the human visual system can do.\nAs a scientific discipline, computer vision is concerned with the theory behind artificial systems that extract information from images.",
+      "isizulu": "Inkundla eyizinhlobonhlobo egxile endleleni okungenziwa ngayo ukuba amakhompyutha athole ukuqonda kwezinga eliphezulu ngezithombe namavidiyo edijithali. Ngokombono wonjiniyela, ihlose ukwenza imisebenzi eyenziwa isistimu yokubuka komuntu.\n Ngokomthetho wesayensi, ukubona kwekhompyutha kukhathazeke ngendaba yamasistimu okwenziwa adonsa imininingwane ezithombeni.",
+      "isixhosa": "Inkalo yezifundo ezahlukeneyo ejongene nendlela iikhompyutha ezinokuthi zenziwe ngayo ukufumana ukuqonda okuphezulu kwimifanekiso yedijithali okanye iividiyo. Ngokwembono yobunjineli, ifuna ukuzenzela imisebenzi enokwenziwa yinkqubo yokubona yomntu.\n Njengoqeqesho lwezenzululwazi, umbono wekhompyutha ujongene nethiyori esemva kweenkqubo ezenziweyo ezikhupha inkcazelo kwimifanekiso.",
+      "afrikaans": "’n Interdissiplinêre vakgebied wat gaan oor hoe rekenaars gemaak kan word om hoëvlakbegrip van digitale prente of video’s te kry. Uit ’n ingenieursoogpunt is dit daarop gemik om take te outomatiseer wat die menslike visuele stelsel kan verrig.\n As ’n wetenskaplike dissipline is rekenaarvisie gemoeid met die teorie agter kunsmatige stelsels wat inligting uit prente haal."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 12,
+    "term_key": "conversational_ai",
+    "term_english": "Conversational AI",
+    "term_isizulu": "Ingxoxo yobuhlakani obakhiwe",
+    "term_isixhosa": "I-AI yokuncokola",
+    "term_afrikaans": "gesprek-KI",
+    "definition": {
+      "english": "A type of artificial intelligence (AI) that can simulate human conversation thanks to natural language processing (NLP) technologies.",
+      "isizulu": "Uhlobo lobuchwepheshe bokwakhiwe (AI) olungalingisa ingxoxo yabantu ngenxa yobuchwepheshe bokucubungula kolimi lwemvelo (NLP).",
+      "isixhosa": "Uhlobo lwe-artificial intelligence (AI) ekwazi ukulinganisa incoko yabantu ngoncedo lobuchwephesha bokulungiswa kolwimi lwendalo (NLP).",
+      "afrikaans": "’n Soort kunsmatige intelligensie (AI) wat menslike gesprekke kan naboots danksy tegnologie vir natuurlike taalverwerking (NTV)."
+    },
+    "category": "Basic",
+    "source": "Google"
+  },
+  {
+    "id": 13,
+    "term_key": "data_anonymization",
+    "term_english": "Data anonymization",
+    "term_isizulu": "Ufihlomvelaphi lwemininingo",
+    "term_isixhosa": "Ukwenza idatha ifihlwe iinkcukacha",
+    "term_afrikaans": "data-anonimisering",
+    "definition": {
+      "english": "A process by which personal data is altered in such a way that a data subject can no longer be identified directly or indirectly, either by the data controller alone or in collaboration with any other party.",
+      "isizulu": "Inqubo yokuguqulwa kwedatha yomuntu ngendlela yokuthi umnikazi wedatha angabe esakwazi ukutholwa ngokuqondile noma ngokungaqondile, kungaba ngesilawuli sedatha sisodwa noma sihlangene nanoma yikuphi okunye.",
+      "isixhosa": "Inkqubo apho idatha yomntu iguqulwa khona ngendlela yokuba umxholo wedatha ungasakwazi ukuchongwa ngokuthe ngqo okanye ngokungathanga ngqo, nokuba ngumlawuli wedatha yedwa okanye ngokubambisana nalo naliphi na elinye iqela.",
+      "afrikaans": "’n Proses waardeur persoonlike data só gewysig word dat ’n datasubjek nie meer direk of indirek deur óf die databeheerder alleen, óf in samewerking met enige ander party geïdentifiseer kan word nie."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 14,
+    "term_key": "data_augmentation",
+    "term_english": "Data augmentation",
+    "term_isizulu": "Isandisamininingo",
+    "term_isixhosa": "Ukwandiswa kwedatha",
+    "term_afrikaans": "data-aanvulling",
+    "definition": {
+      "english": "A statistical technique which allows maximum likelihood estimation from incomplete data.",
+      "isizulu": "Ikhono lezibalo elivumela ukulinganisa kokuqagela okukhulu ngedatha engaphelele.",
+      "isixhosa": "Ubuchule beenkcukacha-manani obuvumela uqikelelo lokunokwenzeka okukhulu okusuka kwidatha engaphelelanga.",
+      "afrikaans": "’n Statistiese tegniek wat ’n skatting van die grootste waarskynlikheid uit onvolledige data moontlik maak."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 15,
+    "term_key": "data_deanonymization",
+    "term_english": "Data de-anonymization",
+    "term_isizulu": "Ivezamvelaphi lemininingo",
+    "term_isixhosa": "Ukwaziwa kwedatha yaziwe kwakhona",
+    "term_afrikaans": "datadeanonimisering",
+    "definition": {
+      "english": "It is the practice of matching anonymous data (also known as de-identified data) with publicly available information, or auxiliary data, in order to discover the person the data belong to. Also known as 'data re-identification'.",
+      "isizulu": "Inqubo yokuqhathanisa idatha engaziwa (eyaziwa nangokuthi yide-identified data) enemininingwane etholakala esidlangalaleni, noma idatha eseceleni, ukuze kutholakale umuntu ongumnikazi waleyo datha. Yaziwa nangokuthi 'yidata re-identification'.",
+      "isixhosa": "Isenzo sokuthelekisa idatha engachazwanga (ekwabizwa ngokuba yidatha eyekisiweyo ukuchonga) enenkcukacha ezifumaneka esidlangalaleni, okanye iinkcukacha ezincedisayo, ukuze kufunyanwe ukuba ngubani umntu wale datha. Ikwabizwa ngokuba 'kukuphinda kuchongwe idatha'.",
+      "afrikaans": "Dit is die praktyk om anonieme data (ook bekend as gedeïdentifiseerde data) te pas by inligting wat publiek beskikbaar is, of aanvullende data, om uit te vind aan watter persoon die data behoort. Dit is ook bekend as “dataheridentifisering”."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 16,
+    "term_key": "data_mining",
+    "term_english": "Data mining",
+    "term_isizulu": "Ukuhlwaya imininingo",
+    "term_isixhosa": "Ukwembiwa kweenkcukacha",
+    "term_afrikaans": "dataontginning",
+    "definition": {
+      "english": "An interdisciplinary subfield of computer science and statistics with an overall goal of extracting information (with intelligent methods) from a data set and transforming the information into a comprehensible structure for further use.",
+      "isizulu": "Inkundla encane eyizinhlobonhlobo yesayensi yekhompyutha nezibalo enomgomo wokudonsa imininingwane (ngezindlela ezihlakaniphile) kusethi yedatha nokuguqula leyo mininingwane ibe yisakhiwo esiqondakalayo ukuze isetshenziswe.",
+      "isixhosa": "Icandelo elingaphantsi kwezifundo zesayensi yekhompyutha neenkcukacha-manani enenjongo yokukhupha inkcazelo (ngeendlela ezikrelekrele) ukusuka kwiseti yedatha nokuguqula inkcazelo kwisakhiwo esiqondakalayo ukuze sisetyenziswe ngakumbi.",
+      "afrikaans": "’n Interdissiplinêre subvakgebied van rekenaarwetenskap en statistiek waarvan die oorkoepelende doel is om inligting (met intelligente metodes) uit ’n datastel te haal en die inligting tot ’n verstaanbare struktuur te omskep vir verdere gebruik."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 17,
+    "term_key": "deep_learning",
+    "term_english": "Deep Learning",
+    "term_isizulu": "Ukufunda usebenzisa izici",
+    "term_isixhosa": "Ukufunda nzulu",
+    "term_afrikaans": "diepleer",
+    "definition": {
+      "english": "Deep learning refers to a class of machine learning algorithms in which a hierarchy of layers is used to transform input data into a slightly more abstract and composite representation. For example, in an image recognition model, the raw input may be an image (represented as a tensor of pixels). The first representational layer may attempt to identify basic shapes such as lines and circles, the second layer may compose and encode arrangements of edges, the third layer may encode a nose and eyes, and the fourth layer may recognize that the image contains a face.",
+      "isizulu": "Ideep learning ibhekisela esigabeni sama-algorithm okufunda komshini lapho amazinga ezendlalelo esetshenziselwa ukuguqula idatha efakwayo ibe yisimo esifihlekile nesididiyelwe. Ngokwesibonelo, kumodeli yokuqashelwa kwesithombe, okufakwayo okungahlungiwe kungase kube isithombe (esimelelwa yitensor yamaphikseli). Isendlalelo sokuqala esimelelayo singase sizame ukubona izinhlobo zezinto ezivamile njengolayini neziyingi, isendlalelo sesibili singase sibhale futhi sifake ikhodi ekuhlelweni kwamachopho, isendlalelo sesithathu singase sifake ikhodi yekhala namehlo, kanti isendlalelo sesine singase sibone ukuthi isithombe siqukethe ubuso.",
+      "isixhosa": "Ukufunda nzulu kubhekisele kwiklasi yokufunda koomatshini beealgorithm apho ukulandelelana kweeleya kusetyenziselwa ukuguqula idatha efakiweyo ibe yinto engabonakaliyo nomboniso odibeneyo. Umzekelo, kwimodeli yokuqaphela umfanekiso, umthombo wokufakwayo unokuba ngumfanekiso (omelwe njengetensor yeepikseli). Ileya yokuqala omeleyo unokuzama ukuchonga iimilo ezisisiseko ezifana nemigca kunye nezangqa, ileya yesibini inokuqamba ize idibanise ulungelelwaniso lwemiphetho, ileya yesithathu inokubhaqa impumlo namehlo, ize ileya yesine iqonde ukuba umfanekiso uqulathe ubuso.",
+      "afrikaans": "Diepleer verwys na ’n klas masjienleeralgoritmes waarin ’n hiërargie lae gebruik word om invoerdata tot ’n effens meer abstrakte en saamgestelde verteenwoordiging te omskep. Byvoorbeeld, in ’n prentherkenningmodel kan die onverwerkte invoer ’n prent wees (wat as ’n tensor pieksels verteenwoordig word). Die eerste verteenwoordigende laag kan probeer om basiese vorms, soos lyne en sirkels, te identifiseer; die tweede laag kan rangskikkings van rande saamstel en enkodeer; die derde laag kan neuse en oë enkodeer; en die vierde laag kan herken dat die prent ’n gesig bevat."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 18,
+    "term_key": "deepfake",
+    "term_english": "Deepfake",
+    "term_isizulu": "Ifihlabuwuwa",
+    "term_isixhosa": "Ideepfake",
+    "term_afrikaans": "diepvervalsing",
+    "definition": {
+      "english": "Images, videos, or audio which are edited or generated using artificial intelligence tools, and which may depict real or non-existent people. They are a type of synthetic media.",
+      "isizulu": "Izithombe, amavidiyo, noma okulalelwayo okuhlelwa noma kukhiqizwe ngamathuluzi wobuchwepheshe bokwakhiwe, futhi okungabonisa abantu bangempela noma abangekho ngokoqobo. Kuyizinhlobo zesynthetic media.",
+      "isixhosa": "Imifanekiso, iividiyo, okanye okumanyelwayo okuedithiweyo okanye okuveliswa kusetyenziswa izixhobo zobukrelekrele ezenziweyo, ezinokuthi zimele abantu bokwenyani okanye abangekhoyo. Ziluhlobo lwemidiya eyenziweyo.",
+      "afrikaans": "Prente, video’s of oudio wat met gebruik van nutsgoed met kunsmatige intelligensie geredigeer of gegenereer is, en wat regte of niebestaande mense kan uitbeeld. Dit is ’n soort sintetiese media."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 19,
+    "term_key": "explainable_ai_xai",
+    "term_english": "Explainable AI (XAI)",
+    "term_isizulu": "Ubuhlakani Obakhiwe Obuchazekayo",
+    "term_isixhosa": "I-AI ecacisekayo (XAI)",
+    "term_afrikaans": "verklaarbare KI (VKI)",
+    "definition": {
+      "english": "Either refers to an artificial intelligence (AI) system over which it is possible for humans to retain intellectual oversight, or refers to the methods to achieve this.",
+      "isizulu": "Ibhekisela kusistimu yobuchwepheshe bokwakhiwe (AI) eyenza kwenzeke ukuthi abantu baqhubeke beqondisa ngokuhlakanipha, noma kubhekisela ezindleleni zokukufinyelela lokhu.",
+      "isixhosa": "Ibhekisa kwinkqubo yobukrelekrele bokwenziwa (AI) apho kunokwenzeka ukuba abantu bagcine ukongamela ubukrelekrele, okanye ibhekisa kwiindlela zokwazi ukuphumeza oku.",
+      "afrikaans": "Dit verwys óf na ’n stelsel met kunsmatige intelligensie (AI) waaroor dit vir mense moontlik is om intellektuele toesig te behou, óf dit verwys na die metodes om dit reg te kry."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 20,
+    "term_key": "fairness_in_ai",
+    "term_english": "Fairness (in AI)",
+    "term_isizulu": "Ukungachemi (ku-AI)",
+    "term_isixhosa": "Ubulungisa (kwi-AI)",
+    "term_afrikaans": "regverdigheid (in KI)",
+    "definition": {
+      "english": "Fairness in machine learning refers to the various attempts at correcting algorithmic bias in automated decision processes based on machine learning models. Decisions made by computers after a machine-learning process may be considered unfair if they were based on variables considered sensitive. For example gender, ethnicity, sexual orientation or disability.",
+      "isizulu": "Ukungachemi ekufundeni komshini kubhekisela emizamweni ehlukahlukene yokulungisa ukuchema kwama-algorithm ezinqubweni zezinqumo ezizenzekelayo ezisekelwe kumamodeli okufunda komshini. Izinqumo ezenziwa amakhompyutha ngemva kwenqubo yokufunda komshini zingase zibhekwe njengezingafanele uma zisekelwe ezingxenyekazini ezibhekwa njengezizwelayo. Ngokwesibonelo ubulili, ubuzwe, ubulili oyamaniseka nabo noma ukukhubazeka.",
+      "isixhosa": "I-Fairness ekufundweni koomatshini ibhekiselele kwiinzame ezahlukeneyo zokulungisa ukuthatha icala kweealgorithm kwiinkqubo zezigqibo ezizenzekelayo ezisekelwe kwiimodeli zokufundwa koomatshini. Izigqibo ezenziwe ziikhompyutha emva kwenkqubo yokufunda koomatshini zinokujongwa njengezingafanelekanga ukuba bezisekelwe kwizinto ezithathwa njengezinovakalelo. Umzekelo isini, ubuhlanga, ukuziqhelanisa ngesondo okanye ukukhubazeka.",
+      "afrikaans": "Regverdigheid in masjienleer verwys na die verskillende pogings om algoritmiese vooroordeel in geoutomatiseerde besluitnemingprosesse op grond van masjienleermodelle reg te stel. Besluite wat ná ’n masjienleerproses deur rekenaars geneem word, kan as onregverdig beskou word as hulle gegrond is op veranderlikes wat as sensitief beskou word. Byvoorbeeld gender, etnisiteit, seksuele oriëntasie of gestremdheid."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 21,
+    "term_key": "fewshot_prompting",
+    "term_english": "Few-shot prompting",
+    "term_isizulu": "Ukuyalela ngokumbalwa",
+    "term_isixhosa": "Uyalelo olumizekelo mininzi",
+    "term_afrikaans": "veelvoorbeeldinstruksieteks",
+    "definition": {
+      "english": "A prompting strategy that includes two or more examples of the desired input and output",
+      "isizulu": "Isu leprompting oluhlanganisa izibonelo ezimbili noma ngaphezulu zokufakwayo nomphumela ofunwayo",
+      "isixhosa": "Isicwangciso esiyalelayo esibandakanya imizekelo emibini okanye ngaphezulu yokufakwayo okufunekayo nesiphumo",
+      "afrikaans": "’n Porboodskapstrategie wat twee of meer voorbeelde van die verlangde invoer en uitvoer insluit"
+    },
+    "category": "Basic",
+    "source": "Google"
+  },
+  {
+    "id": 22,
+    "term_key": "finetuning",
+    "term_english": "Fine-tuning",
+    "term_isizulu": "Ukucolisisa",
+    "term_isixhosa": "Ukutyhuna kakuhle",
+    "term_afrikaans": "verfyning",
+    "definition": {
+      "english": "In deep learning, fine-tuning is an approach to transfer learning in which the parameters of a pre-trained model are trained on new data.",
+      "isizulu": "Ekufundeni ngokujulile, ifine-tuning iyindlela yokudlulisela ukufunda lapho amapharamitha wemodeli eqeqeshwe kusengaphambili eqeqeshelwa idatha entsha.",
+      "isixhosa": "Ekufundeni nzulu, i-fine-tuning yindlela yokudlulisa ukufunda apho iipharamitha zemodeli eqeqeshwe kwangaphambili ziqeqeshelwe idatha entsha.",
+      "afrikaans": "In diepleer is fyn instelling ’n benadering om leer oor te dra waarin die parameters van ’n voorafopgeleide model met nuwe data opgelei word."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 23,
+    "term_key": "generative_ai",
+    "term_english": "Generative AI",
+    "term_isizulu": "Ubuhlakani Obakhiwe Obukhiqizayo",
+    "term_isixhosa": "I-AI yokuvelisa",
+    "term_afrikaans": "generatiewe KI",
+    "definition": {
+      "english": "Artificial intelligence capable of generating text, images, videos, or other data using generative models, often in response to prompts. Generative AI models learn the patterns and structure of their input training data and then generate new data that has similar characteristics.",
+      "isizulu": "Ubuchwepheshe bokwakhiwe bukwazi ukukhiqiza umbhalo, izithombe, amavidiyo, nenye idatha ngamamodeli akhiqizayo, ngokuvamile ngokusabela emiyalelweni. Amamodeli we-AI ekhiqizayo afunda amaphethini nesakhiwo sedatha yokuqeqeshwa yokufakwayo bese ekhiqiza idatha entsha enezici ezifanayo.",
+      "isixhosa": "I-artificial intelligence ekwazi ukuvelisa umbhalo, imifanekiso, iividiyo, okanye enye idatha isebenzisa imodeli yokuzivelisela, ehlala iphendula imiyalelo. Iimodeli ze-AI Yokuvelisa zifunda iiphatheni nolwakhiwo lwedatha yoqeqesho lwazo zize emva koko zivelise idatha entsha eneempawu ezifanayo.",
+      "afrikaans": "Kunsmatige intelligensie wat die vermoë het om teks, prente, video’s of ander data met gebruik van generatiewe modelle te genereer, dikwels in reaksie op porboodskappe. Generatiewe-AI-modelle leer die patrone en struktuur van hul invoeropleidingdata en genereer dan nuwe data wat soortgelyke kenmerke het."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 24,
+    "term_key": "hallucination",
+    "term_english": "Hallucination",
+    "term_isizulu": "Ukudideka",
+    "term_isixhosa": "Ukubona izinto ezingekhoyo",
+    "term_afrikaans": "hallusinasie",
+    "definition": {
+      "english": "A response generated by AI which contains false or misleading information presented as fact.",
+      "isizulu": "Impendulo ekhiqizwa yi-AI equkethe imininingwane engamanga noma edukisayo enikezwa njengeyiqiniso.",
+      "isixhosa": "Impendulo eveliswa yi-AI equlethe inkcazelo engeyonyani okanye elahlekisayo eboniswe njengenyaniso.",
+      "afrikaans": "’n Antwoord gegenereer deur AI wat vals of misleidende inligting bevat, maar as ’n feit voorgehou word."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 25,
+    "term_key": "humanintheloop_hitl",
+    "term_english": "Human-in-the-Loop (HITL)",
+    "term_isizulu": "Inxumano Yomuntu Nomshini",
+    "term_isixhosa": "Ihuman-in-the-Loop (HITL)",
+    "term_afrikaans": "mens-wat-ingesluit-word (MWIW)",
+    "definition": {
+      "english": "In machine learning, HITL is used in the sense of humans aiding the computer in making the correct decisions in building a model.",
+      "isizulu": "Ekufundeni komshini, i-HITL isetshenziswa ngomqondo wokuthi abantu basiza ikhompyutha ekwenzeni izinqumo ezinembile ekwakheni imodeli.",
+      "isixhosa": "Ekufundeni koomatshini, i-HITL isetyenziswa kwingqiqo yabantu encedisa ikhompyutha ekwenzeni izigqibo ezichanekileyo ekwakheni imodeli.",
+      "afrikaans": "In masjienleer word MWIW gebruik in die sin van mense wat die rekenaar bystaan om die korrekte besluite te neem wanneer ’n model gebou word."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 26,
+    "term_key": "large_language_model_llm",
+    "term_english": "Large Language Model (LLM)",
+    "term_isizulu": "Insuselakuyo Yolimi Ngokubanzi",
+    "term_isixhosa": "IModeli yoLwimi eNkulu (LLM)",
+    "term_afrikaans": "groot taalmodel (GTM)",
+    "definition": {
+      "english": "A computational model capable of language generation or other natural language processing tasks. As language models, LLMs acquire these abilities by learning statistical relationships from vast amounts of text during a self-supervised and semi-supervised training process.",
+      "isizulu": "Imodeli yekhompyutha ekwazi ukukhiqiza ulimi noma eminye imisebenzi yokucubungula kolimi lwemvelo. Njengamamodeli wolimi, ama-LLM athola lawa makhono ngokufunda ubuhlobo bezibalo emananini amaningi ombhalo phakathi nenqubo yokuqeqesha ozigada ngokwakho kuyo negadwa ngokwengxenye.",
+      "isixhosa": "Imodeli yekhompyutha ekwaziyo ukuvelisa ulwimi okanye eminye imisebenzi yokulungisa ulwimi lwendalo. Njengeemodeli zolwimi, ii-LLM zifumana obu buchule ngokufunda unxulumano lwamanani ukusuka kumthamo omkhulu wezibhalo ngexesha lenkqubo yoqeqesho oluzigadelayo noluphantsi kweliso eliphakathi.",
+      "afrikaans": "’n Rekenaarmodel wat taal kan genereer of ander take met natuurlike taalverwerking kan uitvoer. As taalmodelle verkry GTM’e hierdie vermoëns deur statistiese verhoudings uit ontsaglike hoeveelhede teks te leer tydens ’n opleidingproses onder selftoesig of semitoesig."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 27,
+    "term_key": "machine_learning_ml",
+    "term_english": "Machine Learning (ML)",
+    "term_isizulu": "Ukufunda Komshini",
+    "term_isixhosa": "IMachine Learning (ML)",
+    "term_afrikaans": "masjienleer (ML)",
+    "definition": {
+      "english": "A field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data and thus perform tasks without explicit instructions.",
+      "isizulu": "Inkundla yokucwaninga ebuchwephesheni bokwakhiwe egxile ekwakhekeni nasocwaningweni lwama-algorithm ezibalo engafunda kudatha futhi iyiguqulele kudatha engabonakali ngaleyo ndlela yenze imisebenzi ngaphandle kweziqondiso ezicacile.",
+      "isixhosa": "Icandelo lokufunda kwi-artificial intelligence ejongene nophuhliso nokufunda ii-algorithim zamanani anokuthi afunde kwidatha kwaye enze ngokubanzi kwidatha engabonakaliyo kwaye ngaloo ndlela enze imisebenzi ngaphandle kwemiyalelo ecacileyo.",
+      "afrikaans": "’n Studierigting in kunsmatige intelligensie wat ingestel is op die ontwikkeling en bestudering van statistiese algoritmes wat uit data kan leer en dit vir onbekende data kan veralgemeen, en gevolglik take sonder uitdruklike instruksies kan uitvoer."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 28,
+    "term_key": "multimodal_learning",
+    "term_english": "Multimodal learning",
+    "term_isizulu": "Ukufunda ngezinsuselakuyo eziningi",
+    "term_isixhosa": "Ukufunda ngeeModali ezininzi",
+    "term_afrikaans": "multimodale leer",
+    "definition": {
+      "english": "A type of deep learning using multiple modalities of data, such as text, audio, or images.",
+      "isizulu": "Uhlobo lokufunda okujulile olusebenzisa amamodali wedatha angaphezu kweyodwa, njengombhalo, okulalelwayo, noma izithombe.",
+      "isixhosa": "Uhlobo lokufunda olunzulu usebenzisa iindela ezininzi zedatha, ezinjengemibhalo, okumanyelwayo, okanye imifanekiso.",
+      "afrikaans": "’n Soort diepleer wat veelvuldige modaliteite data, soos teks, oudio of prente, gebruik."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 29,
+    "term_key": "natural_language_processing_nlp",
+    "term_english": "Natural Language Processing (NLP)",
+    "term_isizulu": "Ukucubungula Kolimi Lwemvelo (NLP)",
+    "term_isixhosa": "UkuSetyenzwa koLwimi lweNdalo (NLP)",
+    "term_afrikaans": "natuurliketaalverwerking (NTV)",
+    "definition": {
+      "english": "An interdisciplinary subfield of computer science and artificial intelligence, primarily concerned with providing computers with the ability to process data encoded in natural language. \nMajor tasks in natural language processing are speech recognition, text classification, natural-language understanding, and natural-language generation.",
+      "isizulu": "Inkundla engaphezu kweyodwa yesayensi yekhompyutha nobuchwepheshe bokwakhiwe, egxile ngokuyinhloko ekunikezeni amakhompyutha ikhono lokucubungula idatha ebhalwe ngekhodi yolimi olungokwemvelo. \n Imisebenzi emikhulu ekucubunguleni kolimi lwemvelo ukubonwa kwengxoxo, ukuhlunga umbhalo, ukuqonda ulimi lwemvelo, nokukhiqiza ulimi lwemvelo.",
+      "isixhosa": "Indawo engaphantsi kwezifundo zenzululwazi yekhompyutha ne-artificial intelligence, yeyona nto ijongene nokubonelela iikhompyutha ngesakhono sokucubungula idatha efakwe ngekhowudi ngolwimi lwendalo. \n Imisebenzi ephambili ekusetyenzweni kolwimi lwendalo kukunakanwa kwentetho, ukuhlelwa kwemibhalo, ukuqonda ulwimi lwendalo, nokuveliswa kolwimi lwendalo.",
+      "afrikaans": "’n Interdissiplinêre subvakgebied in rekenaarwetenskap en kunsmatige intelligensie wat hoofsaaklik daarop ingestel is om aan rekenaars die vermoë te gee om data te verwerk wat in natuurlike taal geënkodeer is. \n Belangrike take in natuurlike taalverwerking is spraakherkenning, teksklassifikasie, natuurlike taalbegrip en natuurlike taalgenerering."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 30,
+    "term_key": "noisy_data",
+    "term_english": "Noisy data",
+    "term_isizulu": "Imininingo enolwazi olungadingeki",
+    "term_isixhosa": "Idatha eninzi engelo ncedo",
+    "term_afrikaans": "raserige data",
+    "definition": {
+      "english": "Data with a large amount of additional meaningless information in it called noise.",
+      "isizulu": "Idatha enenani elikhulu lemininingwane engenancazelo kuyo ebizwa ngomsindo.",
+      "isixhosa": "Idatha enesixa esikhulu senkcazelo eyongezelelweyo engenantsingiselo kuyo ibizwa ngokuba yi-noise.",
+      "afrikaans": "Data met ’n groot hoeveelheid bykomende, betekenislose inligting daarin wat geraas genoem word."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 31,
+    "term_key": "oneshot_prompting",
+    "term_english": "One-shot prompting",
+    "term_isizulu": "Ukuyalelela ngokukodwa",
+    "term_isixhosa": "Uyalelo olumzekelo mnye",
+    "term_afrikaans": "eenvoorbeeldinstruksieteks",
+    "definition": {
+      "english": "A prompting strategy that includes one example of the desired input and output",
+      "isizulu": "Isu lomyalelo elibandakanya isibonelo esisodwa sokufakwayo nomphumela ofiselekayo",
+      "isixhosa": "Isicwangciso sokuyalela esibandakanya umzekelo omnye wento efakwayo efunekayo nesiphumo",
+      "afrikaans": "’n Porboodskapstrategie wat een voorbeeld van die verlangde invoer en uitvoer insluit"
+    },
+    "category": "Basic",
+    "source": "Google"
+  },
+  {
+    "id": 32,
+    "term_key": "open_source",
+    "term_english": "Open source",
+    "term_isizulu": "Umthombo ovulekile",
+    "term_isixhosa": "Umthombo ovulelekileyo",
+    "term_afrikaans": "oopbron",
+    "definition": {
+      "english": "A source code (a plain text computer program written in a programming language) that is made freely available for possible modification and redistribution.",
+      "isizulu": "Ikhodi yomthombo (uhlelo lwekhompyutha lombhalo ongenalutho olubhalwe ngolimi lweprogramming) etholakala mahhala ukuze iguqulwe futhi isakazwe kabusha.",
+      "isixhosa": "Ikhowudi yomthombo (inkqubo yekhompyutha ebhaliweyo ecacileyo ebhalwe ngolwimi lwenkqubo) eyenziwe ifumaneke ngokukhululekileyo ukuze ikwazi ukuguqulwa nokusasazwa kwakhona.",
+      "afrikaans": "’n Bronkode (’n rekenaarprogram in skoonteks wat in ’n programmeertaal geskryf is) wat vrylik beskikbaar gestel word vir moontlike wysiging en herverspreiding."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 33,
+    "term_key": "output",
+    "term_english": "Output",
+    "term_isizulu": "Umkhiqizo",
+    "term_isixhosa": "Imveliso",
+    "term_afrikaans": "afvoer",
+    "definition": {
+      "english": "The information or creative work that an AI tool produces after it is prompted, such as an answer to a question, a text summary, an image, or a piece of music",
+      "isizulu": "Imininingwane noma umsebenzi wobuciko okhiqizwa yithuluzi le-AI ngemva komyalelo, njengempendulo embuzweni, isifinyezo sombhalo, isithombe, noma umculo",
+      "isixhosa": "Inkcazelo okanye umsebenzi wokudala oveliswa sisixhobo se-AI emva kokuyalelwa, njengempendulo yombuzo, isishwankathelo sombhalo, umfanekiso, okanye isiqwenga somculo",
+      "afrikaans": "Die inligting of kreatiewe werk wat ’n AI-nutsding lewer nadat dit gepor is, soos ’n antwoord op ’n vraag, ’n teksopsomming, ’n prent of ’n stuk musiek"
+    },
+    "category": "Basic",
+    "source": "Google"
+  },
+  {
+    "id": 34,
+    "term_key": "prompt__",
+    "term_english": "Prompt",
+    "term_isizulu": "Umyalelo",
+    "term_isixhosa": "Umyalelo",
+    "term_afrikaans": "instruksieteks",
+    "definition": {
+      "english": "An instruction, usually expressed in natural language, used to get the desired output from a generative AI engine.",
+      "isizulu": "Isiqondiso, ngokuvamile esivezwa ngolimi olungokwemvelo, esisetshenziselwa ukuthola umphumela ofiswayo enjinini ye-AI ekhiqizayo.",
+      "isixhosa": "Umyalelo, odla ngokuchazwa ngolwimi lwendalo, osetyenziselwa ukufumana imveliso efunekayo kwi-injini ye-AI yokuvelisa.",
+      "afrikaans": "’n Instruksie, gewoonlik uitgedruk in natuurlike taal, wat gebruik word om die verlangde uitvoer van ’n generatiewe-AI-enjin te kry."
+    },
+    "category": "Basic",
+    "source": "Google"
+  },
+  {
+    "id": 35,
+    "term_key": "prompt_engineering",
+    "term_english": "Prompt engineering",
+    "term_isizulu": "Ubunjiniyela bemiyalelo",
+    "term_isixhosa": "Ubunjinelimyalelo",
+    "term_afrikaans": "instruksieteksontwerp",
+    "definition": {
+      "english": "The process of structuring an instruction that can be interpreted and understood by a generative AI model.",
+      "isizulu": "Inqubo yokwakha umyalelo ongase uchazwe futhi uqondwe yimodeli ye-AI ekhiqizayo.",
+      "isixhosa": "Inkqubo yokumisela umyalelo onokutolikwa uze uqondwe yimodeli ye-AI yokuvelisa.",
+      "afrikaans": "Die proses om ’n instruksie te struktureer wat deur ’n generatiewe-AI-model geïnterpreteer en verstaan kan word."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 36,
+    "term_key": "pseudonymization_",
+    "term_english": "Pseudonymization",
+    "term_isizulu": "Ukuzivezambumbulu",
+    "term_isixhosa": "IPseudonymization",
+    "term_afrikaans": "pseudonimisering",
+    "definition": {
+      "english": "The process of obscuring data with the ability to re-identify it later. Personally identifiable information fields within a data record are replaced by one or more artificial identifiers, or pseudonyms.",
+      "isizulu": "Inqubo yokufihla idatha ngendlela yokukwazi ukuyibona futhi kamuva. Izinkundla zolwazi olukhomba umuntu siqu (PII) erekhodini ledatha ziyakhishwa kufakwe izinkomba zokwenziwa ezizodwa noma ngaphezulu, noma amapseudonyms.",
+      "isixhosa": "Inkqubo yokufihla idatha nokwazi ukuyichonga kwakhona kamva. Indawo yenkcazelo echongiweyo ngokobuqu kwirekhodi yedatha ethathelwe indawo sisifanisi esinye, okanye ngapezulu, okanye ii-pseudonym.",
+      "afrikaans": "Die proses om data te verdoesel met die vermoë om dit later te heridentifiseer. Velde met persoonlik identifiseerbare inligting in ’n datarekord word vervang met een of meer kunsmatige identifiseerders, of pseudonieme."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 37,
+    "term_key": "raw_data",
+    "term_english": "Raw data",
+    "term_isizulu": "Imininingo engahlungiwe",
+    "term_isixhosa": "Idatha ekrwada",
+    "term_afrikaans": "onverwerkte data",
+    "definition": {
+      "english": "Also known as primary data, are data (e.g., numbers, instrument readings, figures, etc.) collected from a source, prior to cleaning or analysis.",
+      "isizulu": "Yaziwa nangokuthi idatha eyinhloko, iyidatha (isib., izinombolo, ukufundwa kwethuluzi, izinombolo, njll.) eqongelelwa emthonjeni, ngaphambi kokuhlanza noma ukuhlaziya.",
+      "isixhosa": "Ekwabizwa ngokuba yidatha yangaphambili, yidatha (umzekelo, amanani, ukufundwa kwezixhobo, amanani, njalo-njalo.) eqokelelwe kumthombo ngaphambi kokucoca okanye uhlalutyo.",
+      "afrikaans": "Ook bekend as primêre data – dit is data (byvoorbeeld nommers, instrumentlesings, syfers, ensovoorts) wat van ’n bron af ingesamel is, voordat dit opgeruim of ontleed is."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 38,
+    "term_key": "reinforcement_learning_rl",
+    "term_english": "Reinforcement Learning (RL)",
+    "term_isizulu": "Ukufunda Ukuthatha Izinqumo",
+    "term_isixhosa": "Ukufunda ngokuKhuthazwa (RL)",
+    "term_afrikaans": "versterkingleer (VL)",
+    "definition": {
+      "english": "An interdisciplinary area of machine learning and optimal control concerned with how an intelligent agent ought to take actions in a dynamic environment in order to maximize the cumulative reward.",
+      "isizulu": "Indawo engaphezu kweyodwa yokufunda komshini nokulawula okuthuthukisiwe okugxile endleleni i-ejenti ehlakaniphile okufanele ithathe ngayo izinyathelo endaweni eshintshashintshayo ukuze kuthuthukiswe umvuzo oqongelelwe.",
+      "isixhosa": "Icandelo lokufunda koomatshini nolawulo olufanelekileyo olunenkxalabo ngendlela iarhente ekrelekrele ekufuneka ithathe ngayo amanyathelo kwindawo eguqukayo ukuze kwandiswe umvuzo owongezelekayo.",
+      "afrikaans": "’n Interdissiplinêre terrein van masjienleer en optimale beheer wat gemoeid is met hoe ’n intelligente agent in ’n dinamiese omgewing behoort op te tree om die kumulatiewe beloning so groot moontlik te maak."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 39,
+    "term_key": "robotics",
+    "term_english": "Robotics",
+    "term_isizulu": "IRobotiksi",
+    "term_isixhosa": "Irobhothiksi",
+    "term_afrikaans": "robotika",
+    "definition": {
+      "english": "The interdisciplinary study and practice of the design, construction, operation, and use of robots (a machine—especially one programmable by a computer—capable of carrying out a complex series of actions automatically).",
+      "isizulu": "Ucwaningo olungaphezu kolulodwa nomsebenzi wedizayini, ukwakha, ukusebenza, nokusetshenziswa kwamarobhothi (umshini—ikakhulu ongahlelwa yikhompyutha—okwazi ukufeza uchungechunge lwezenzo eziyinkimbinkimbi ngokuzenzekelayo).",
+      "isixhosa": "Uphononongo lwezifundo ezahlukahlukeneyo nokusebenza koyilo, ukwakhiwa, ukusebenza, kunye nokusetyenziswa kweerobhothi (umatshini–ngakumbi omnye ocwangciswayo yikhompyutha–ekwaziyo ukwenza uluhlu olunzima lwezenzo ngokuzenzekelayo).",
+      "afrikaans": "Die interdissiplinêre bestudering en toepassing van die ontwerp, konstruksie, bedryf en gebruik van robotte (’n masjien – veral een wat deur ’n rekenaar geprogrammeer kan word – wat in staat is om ’n komplekse reeks handelinge outomaties uit te voer)."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 40,
+    "term_key": "speech_recognition",
+    "term_english": "Speech recognition",
+    "term_isizulu": "Inzwagezwi",
+    "term_isixhosa": "Ukunakanwa kwentetho",
+    "term_afrikaans": "spraakherkenning",
+    "definition": {
+      "english": "An interdisciplinary subfield of computer science and computational linguistics that develops methodologies and technologies that enable the recognition and translation of spoken language into text by computers.",
+      "isizulu": "Inkundla engaphezu kweyodwa yesayensi yekhompyutha nolimi lwekhompyutha olusungula izindlela nobuchwepheshe obuvumela ukuqashelwa nokuhunyushwa kolimi olukhulunywayo ngombhalo emakhompyutheni.",
+      "isixhosa": "Icandelo elingaphantsi kwezifundo ezahlukeneyo zenzululwazi yekhompyutha neelwimi zekhompyutha eziphuhlisa iindlela nobuchwepheshe obuvumela ukuqondwa nokuguqulelwa kolwimi oluthethwayo kwisicatshulwa ngeekhompyutha.",
+      "afrikaans": "’n Interdissiplinêre subvakgebied van rekenaarwetenskap en rekenaarlinguistiek wat metodologieë en tegnologieë ontwikkel wat die herkenning en vertaling van gesproke taal in teks deur rekenaars moontlik maak."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 41,
+    "term_key": "supervised_learning",
+    "term_english": "Supervised learning",
+    "term_isizulu": "Ukufunda okuqashelwe",
+    "term_isixhosa": "Ukufunda okujongiweyo",
+    "term_afrikaans": "leer onder toesig",
+    "definition": {
+      "english": "A paradigm in machine learning where input objects and a desired output value train a model.",
+      "isizulu": "Isibonelo sokufunda komshini lapho izinto ezifakwayo nenani lomphumela ofiswayo ziqeqesha imodeli.",
+      "isixhosa": "I-paradigm ekufundeni koomatshini apho izinto ezifakwayo nexabiso elifunekayo lemveliso liqeqesha imodeli.",
+      "afrikaans": "’n Paradigma in masjienleer waar invoervoorwerpe en ’n verlangde uitvoerwaarde ’n model oplei."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 42,
+    "term_key": "synthetic_media",
+    "term_english": "Synthetic media",
+    "term_isizulu": "Ezokwazisa ezikhiqizwa umshini",
+    "term_isixhosa": "Imidiya yokwenziwayo",
+    "term_afrikaans": "sintetiese media",
+    "definition": {
+      "english": "A catch-all term for the artificial production, manipulation, and modification of data and media by automated means, especially through the use of artificial intelligence algorithms, such as for the purpose of misleading people or changing an original meaning. Also known as AI-generated media.",
+      "isizulu": "Itemu elihlanganisa konke lomkhiqizo owakhiwe, ukufuzisela, nokuguqulwa kwedatha nemidiya ngokuzenzakalelayo, ikakhulu ngokusebenzisa ama-algorithms wobuchwepheshe bokwakhiwe, ngenjongo yokudukisa abantu noma ukushintsha incazelo yasekuqaleni. Yaziwa nangokuthi yimidiya ekhiqizwe yi-AI.",
+      "isixhosa": "Intetho ehlala isetyenziswa yemveliso eyenziweyo , ukwenziwa nokuguqulwa kwedatha kunye nemidiya ngeendlela ezizenzekelayo, ngokukodwa ngokusetyenziswa kwee-algorithms ze-artificial intelligence, njengenjongo yokulahlekisa abantu okanye ukutshintsha intsingiselo yangaphambili. Ekwabizwa ngokuba yimidiya eveliswe yi-AI.",
+      "afrikaans": "’n Versamelterm vir die kunsmatige produksie, manipulasie en modifikasie van data en media deur geoutomatiseerde metodes, veral deur die gebruik van algoritmes met kunsmatige intelligensie, soos met die doel om mense te mislei of om ’n oorspronklike betekenis te verander. Ook bekend as AI-gegenereerde media."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 43,
+    "term_key": "transfer_learning",
+    "term_english": "Transfer learning",
+    "term_isizulu": "Ukufunda kokudlulisela",
+    "term_isixhosa": "Udluliselo lokufundiweyo",
+    "term_afrikaans": "oordragleer",
+    "definition": {
+      "english": "Transfer learning (TL) is a technique in machine learning (ML) in which knowledge learned from a task is re-used in order to boost performance on a related task.[1] For example, for image classification, knowledge gained while learning to recognize cars could be applied when trying to recognize trucks.",
+      "isizulu": "Ukufunda kokudlulisela (TL) ingubuciko ekufundeni komshini (ML) lapho ulwazi olutholwe emsebenzini lusetshenziswa kabusha ukuze kuthuthukiswe ukusebenza komsebenzi ohlobene.[1] Ngokwesibonelo, ekuhlungeni isithombe, ulwazi olutholwe ngesikhathi kufundwa ukuqaphela izimoto lungasebenza uma kuzanywa ukuqaphela amaloli.",
+      "isixhosa": "Ukufunda okudluliswayo (TL) bubuchule ekufundeni koomatshini (ML) apho ulwazi olufundwe kumsebenzi luphinda lusetyenziswe ukuze kunyuswe ukusebenza komsebenzi onxulumeneyo.[1] Umzekelo, kuhlelo lwemifanekiso, ulwazi olufunyenwe ngelixa ufunda ukuqaphela iimoto lunokusetyenziswa xa kuzanywa ukuqatshelwa iilori.",
+      "afrikaans": "Oordragleer (OL) is ’n tegniek in masjienleer (ML) waarin kennis wat uit ’n taak geleer is, weer gebruik word om die prestasie met ’n verwante taak te verbeter.[1] Byvoorbeeld, vir prentklassifikasie kan die kennis wat verkry is terwyl daar geleer is om motors te herken, toegepas word wanneer daar geprobeer word om vragmotors te herken."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 44,
+    "term_key": "unsupervised_learning",
+    "term_english": "Unsupervised learning",
+    "term_isizulu": "Ukufunda okungagadiwe",
+    "term_isixhosa": "Ukufunda okungajongwangwa",
+    "term_afrikaans": "leer sonder toesig",
+    "definition": {
+      "english": "A framework in machine learning where, in contrast to supervised learning, algorithms learn patterns exclusively from unlabeled data.",
+      "isizulu": "Ifremuwekhi ekufundeni komshini lapho, ngokungafani nokufunda okugadiwe, ama-algorithms afunda amaphethini ngokukhethekile kudatha engenalebula.",
+      "isixhosa": "Isakhelo ekufundweni koomatshini apho, ngokuchaseneyo nokufunda okugadiweyo, ii-algorithm zifunda iipateni ngokukodwa kwiidatha ezingabhalwanga.",
+      "afrikaans": "’n Raamwerk in masjienleer waar – anders as met leer onder toesig – algoritmes patrone eksklusief uit ongemerkte data leer."
+    },
+    "category": "Basic",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 45,
+    "term_key": "zeroshot_prompting",
+    "term_english": "Zero-shot prompting",
+    "term_isizulu": "Ukuyalela ngeze",
+    "term_isixhosa": "Uyalelo olungena mizekelo",
+    "term_afrikaans": "geenvoorbeeldinstruksieteks",
+    "definition": {
+      "english": "A prompting strategy that doesn’t include any examples about the desired input and output",
+      "isizulu": "Isu lokukhumbuza elingabandakanyi noma iziphi izibonelo ezimayelana nokufakwayo kanye nomphumela ofiswayo",
+      "isixhosa": "Isicwangiso sokuyalela esingabandakanyi nayiphi na imizekelo ngokufakwayo okufunekayo nesiphumo.",
+      "afrikaans": "’n Porboodskapstrategie wat geen voorbeelde van die verlangde invoer en uitvoer insluit nie"
+    },
+    "category": "Basic",
+    "source": "Google"
+  },
+  {
+    "id": 46,
+    "term_key": "ab_testing",
+    "term_english": "A/B testing",
+    "term_isizulu": "Ukuhlolakuqhathanisa imikhiqizo",
+    "term_isixhosa": "Uvavanyo lweA/B",
+    "term_afrikaans": "A/B-toetsing",
+    "definition": {
+      "english": "A statistical way of comparing two (or more) techniques—the A and the B. Typically, the A is an existing technique, and the B is a new technique. A/B testing not only determines which technique performs better but also whether the difference is statistically significant.",
+      "isizulu": "Indlela yezibalo yokuqhathanisa izindlela - u-A kanye no-B. Ngokujwayelekile, u-A uyindlela ekhona, bese u-B abe yindlela entsha. Ukuhlola kwe-A/B akugcini ngokunquma ukuthi iyiphi indlela esebenza kangcono kodwa nokuthi umehluko wezibalo ubalulekile na.",
+      "isixhosa": "Indlela yezibalo yokuthelekisa iindlela ezimbini (okanye ngaphezulu)-i-A kunye ne-B. Ngokuqhelekileyo, i-A yinkqubo ekhoyo, kwaye i-B yindlela entsha. Uvavanyo lwe-A/B alubonisi nje kuphela ukuba boluphi na ubugcisa obusebenza ngcono kodwa nokuba umahluko ubalulekile ngokwezibalo.",
+      "afrikaans": "’n Statistiese manier om twee (of meer) tegnieke te vergelyk - die A en die B. Gewoonlik is die A ’n bestaande tegniek en die B ’n nuwe tegniek. A/B-toetse bepaal nie net watter tegniek beter presteer nie, maar ook of die verskil wel statisties relevant is."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 47,
+    "term_key": "ablation",
+    "term_english": "Ablation",
+    "term_isizulu": "ukukhipha izakhi",
+    "term_isixhosa": "Ukukhutshwa",
+    "term_afrikaans": "ablasie",
+    "definition": {
+      "english": "In artificial intelligence (AI), particularly machine learning (ML), ablation is the removal of a component of an AI system. An ablation study investigates the performance of an AI system by removing certain components to understand the contribution of the component to the overall system.",
+      "isizulu": "Ubuchwepheshe obusebenza ngokungasikho okwemvelo (i-AI), ikakhulukazi ukufunda ngomshini (i-ML), ukukhipha izakhi zohlelo lwe-AI. Ucwaningo lwezakhi luhlola ukusebenza kohlelo lwe-AI ngokususa izakhi ezithile ukuze uqonde igalelo lezakhi ohlelweni lulonke.",
+      "isixhosa": "Kubukrelekrele obenziweyo (iAI), ngokukodwa ukufundwa komatshini (ML), ukukhutshwa kukukhutshwa kwecandelo lenkqubo yeAI. Uphononongo lokuchithwa luphanda ukusebenza kwenkqubo yeAI ngokususa amacandelo athile ukuqonda igalelo lecandelo kwinkqubo yonke.",
+      "afrikaans": "In kunsmatige intelligensie (KI), spesifiek masjienleer (ML), is ablasie die verwydering van ’n komponent van ’n KI-stelsel. ’n Ablasiestudie ondersoek die werkverrigting van ’n KI-stelsel deur sekere komponente te verwyder om die bydrae van die komponent tot die algehele stelsel te verstaan."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 48,
+    "term_key": "ai_adoption",
+    "term_english": "AI Adoption",
+    "term_isizulu": "Ukwamukela Ubuhlakani Obakhiwe",
+    "term_isixhosa": "Uguqulelo kwiAI",
+    "term_afrikaans": "KI-ingebruikneming",
+    "definition": {
+      "english": "In computing, adoption means the transfer (conversion) between an old system and a target system in an organization (or more broadly, by anyone). In regard to AI, it means using artificial intelligence to improve workflows and decision-making processes",
+      "isizulu": "Kwezocwaningo lwamakhompyutha, ukuguqukela kusho ukudlulisa (ukushintsha) usuke ohlelweni oludala kanye nohlelo okuphokophelwe kulo esikhungweni (noma kabanzi, okwenziwa yinoma wubani). Maqondana ne-AI, kusho ukusebenzisa ubuchwephe obusebenza ngokungasikho okwemvelo ukuthuthukisa umsebenzi kanye nezinqubo zokuthatha izinqumo",
+      "isixhosa": "Ekusebenzeni kweekhompyutha, uguqulelo luthetha ukudluliselwa (ukuguqulwa) phakathi kwenkqubo endala nenkqubo eyithagethi  kwintlangano (okanye ngokubanzi, nguye nabani na). Ngokuphathelele iAI, kuthetha ukusebenzisa ubukrelekrele obenziweyo ukuze kuphuculwe ukuhamba komsebenzi neenkqubo zokwenza izigqibo.",
+      "afrikaans": "In rekenaarwese beteken ingebruikneming die oordrag (omskakeling) tussen ’n ou stelsel en ’n teikenstelsel in ’n organisasie (of wyer nog, deur enigiemand). Met betrekking tot KI beteken dit dat kunsmatige intelligensie gebruik word om werkvloei en besluitnemingprosesse te verbeter."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 49,
+    "term_key": "anomaly_detection",
+    "term_english": "Anomaly detection",
+    "term_isizulu": "Ukuhlonza okungavamile",
+    "term_isixhosa": "Ufunyaniso lokungaqhelekanga",
+    "term_afrikaans": "afwykingbespeuring",
+    "definition": {
+      "english": "In machine learning, this is the process of using machine learning models to identify anomalies rapidly. This serves several purposes, whether to maintain clean, high-quality data that you will use for processing or specific business purposes.",
+      "isizulu": "Ekufundeni ngemishini, lokhu kuyinqubo yokusebenzisa izinhlelo zokufunda ngemishini sokuhlonza okungavamile ngokushesha. Lokhu kusebenza ngokwezinhloso ezihlukene, okungaba wukugcina imininingwane engenasici, eseqophelweni eliphezulu ozoyisebenzisela ukulungisa noma izinhloso zebhizinisi ezibaluliwe.",
+      "isixhosa": "Ukufunda koomatshini, le yinkqubo yokusebenzisa iimodeli zokufunda ngoomatshini ukuchonga izinto ezingaqhelekanga ngokukhawuleza. Oku kusebenzela iinjongo ezininzi, nokuba kukugcina idatha ecocekileyo, ekumgangatho ophezulu oya kuyisebenzisela ukuprosesa okanye iinjongo ezithile zoshishino.",
+      "afrikaans": "In masjienleer is dit die proses waardeur masjienleermodelle gebruik word om onreëlmatighede vinnig te identifiseer. Dit dien verskeie doele, onder andere die behoud van skoon, hoëgehaltedata wat gebruik word vir prosessering of spesifieke besigheidsdoeleindes."
+    },
+    "category": "Advanced",
+    "source": ""
+  },
+  {
+    "id": 50,
+    "term_key": "artifical_general_intelligence",
+    "term_english": "Artifical general intelligence",
+    "term_isizulu": "Ubuhlakani Obakhiwe Obuvamile",
+    "term_isixhosa": "Ubukrelekrele obenziweyo ngokubanzi",
+    "term_afrikaans": "kunsmatige algemene intelligensie",
+    "definition": {
+      "english": "A non-human mechanism that demonstrates a broad range of problem solving, creativity, and adaptability. For example, a program demonstrating artificial general intelligence could translate text, compose symphonies, and excel at games that have not yet been invented.",
+      "isizulu": "Inqubo engeziwa abantu yokuveza uhla olubanzi lokuxazulula inkinga, ubuciko, kanye nokuhambisana nezimo. Isibonelo, uhlelo olubonisa ubuchwepheshe obusebenza ngokungasikho okwemvelo jikelele obungakwazi ukuhumusha umbhalo, buqambe imiculo, futhi buhambe phambili emidlalweni engakasungulwa.",
+      "isixhosa": "Indlela engeyoyamntu ebonisa uluhlu olubanzi lokusombulula iingxaki, ukuyila,  nokuguquguquka. Umzekelo, iprogramu ebonisa ubukrelekrele obenziweyo ngokubanzi  bunokuguqulela umbhalo, buqambe iisimfoni, buze bugqwese kwimidlalo engekaveliswa.",
+      "afrikaans": "’n Niemenslike meganisme wat ’n algemene, wye reeks probleemoplossing, kreatiwiteit en aanpasbaarheid demonstreer. Byvoorbeeld, ’n program wat kunsmatige intelligensie demonstreer kan teks vertaal, simfonieë komponeer en uitblink in speletjies wat nog nie geskep is nie."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 51,
+    "term_key": "artificial_narrow_intelligence_ani",
+    "term_english": "Artificial Narrow Intelligence (ANI)",
+    "term_isizulu": "Ubuhlakani Obakhiwe Obubhuncene",
+    "term_isixhosa": "Ubukrelekrele oBenziweyo oBumxinwa (ANI)",
+    "term_afrikaans": "kunsmatige beperkte intelligensie (KBI)",
+    "definition": {
+      "english": "Narrow AI can be classified as being “limited to a single, narrowly defined task. Most modern AI systems would be classified in this category.” Some examples of narrow AI are self-driving cars and robot systems used in the medical field.",
+      "isizulu": "I-AI encinyanane okungathiwa \"inomkhawulo wokwenza umsebenzi owodwa umcinyane ochaziwe. Izinhlelo ze-AI zesimanje eziningi zingafakwa kulesi sigaba.\" Ezinye izibonelo zobuchwepheshe obusebenza ngokungasikho okwemvelo obuncinyane yizimoto ezimoto ezizishayelayo kanye nezinhlelo zamarobhothi ezisetshenziswa emkhakheni wezokwelapha.",
+      "isixhosa": "I-AI Emxinwa inokuhlelwa “njengesikelwe umda kumsebenzi omnye ochaziweyo. Uninzi lweenkqubo ze-AI zanamhlanje zingahlelwa kolu didi\". Eminye imizekelo ye-AI emxinwa ziimoto eziziqhubayo neenkqubo zerobhothi ezisetyenziswa kwicandelo lezonyango.",
+      "afrikaans": "Beperkte KI kan geklassifiseer word as \"beperk tot ’n enkel, noukeurig gedefinieerde taak\". Meeste moderne KI-stelsels sal in hierdie kategorie geklassifiseer word\". ’n Paar voorbeelde van beperkte KI is selfbestuurkarre en robotstelsels wat in die mediese veld gebruik word."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 52,
+    "term_key": "automl_automated_machine_learning",
+    "term_english": "AutoML (Automated Machine Learning)",
+    "term_isizulu": "Ukufunda Kwemishini Ngokuzenzekela",
+    "term_isixhosa": "iAutoML (ukuFunda ngoMatshini okuZenzekelayo)",
+    "term_afrikaans": "OutoML (outomatiese masjienleer)",
+    "definition": {
+      "english": "Automated machine learning (AutoML) is the process of automating the tasks of applying machine learning to real-world problems. It is the combination of automation and ML.",
+      "isizulu": "Ufunda kwemishini ngokuzenzekela (i-AutoML) yinqubo yokuhlela ukuba imisebenzi izenzekele usebenzisa ukufunda kwemishini ezinkingeni zasemhlabeni zangempela. Kuhlanganisa ukuzenzekela kanye ne-ML.",
+      "isixhosa": "Ukufunda ngomatshini ngokuzenzekelayo (iAutoML) yinkqubo yokuzenzela imisebenzi yokufaka umatshini wokufunda kwiingxaki zehlabathi lokwenyani. Yindibaniselwano yokuzenzela neML.",
+      "afrikaans": "Outomatiese masjienleer (OutoML) is die proses waardeur die take waarin masjienleer op regtewêreldprobleme toegepas word, geoutomatiseer word. Dis die kombinasie van outomatisering en masjienleer."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 53,
+    "term_key": "big_data",
+    "term_english": "Big data",
+    "term_isizulu": "Imininingo emikhulu",
+    "term_isixhosa": "Idatha enkulu",
+    "term_afrikaans": "groot data",
+    "definition": {
+      "english": "Primarily refers to data sets that are too large or complex to be dealt with by traditional data-processing application software. Big data usually includes data sets with sizes beyond the ability of commonly used software tools to capture, curate, manage, and process data within a tolerable elapsed time.",
+      "isizulu": "Kusho uhlu lwemininingwane olukhulu noma oludidayo oluzobhekana nesoftiwe yohlelo lokulungisa imininingwane lakudala. Imininingwane emikhulu ibandakanya uhlu lwemininingwane enobungakho obungaphezul kwamandla eamathuluzi esoftiwe evame ukusetshenziswa okuqopha, ukuphatha, ukulawula, nokulungisa imininingwane esikhathini esidlulile esamukelekile.",
+      "isixhosa": "Ngokuyintloko ibhekisa kwiiseti zedatha ezinkulu kakhulu okanye ezintsokothileyo ukuba zingasetyenzwa ngokwesiko lenkqubo yedatha yesoftware. Idatha enkulu idla ngokubandakanya iiseti zedatha ezinobungakanani obungaphaya kwamandla ezixhobo zesoftware ezisetyenziswa ngokuqhelekileyo ukubamba, ukulungelelanisa, ukulawula, nokucwangcisa idatha kwixesha elinyamezelekayo.",
+      "afrikaans": "Verwys hoofsaaklik na datastelle wat te groot of kompleks is om deur tradisionele appsagteware vir dataprosessering gehanteer te word. Grootdata sluit gewoonlik datastelle in met groottes bó die vermoëns van sagtewarenutsgoed wat gewoonlik gebruik word om data binne ’n draaglike tydsduur vas te vang, saam te stel, te bestuur en te prosesseer."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 54,
+    "term_key": "binary_classification",
+    "term_english": "Binary classification",
+    "term_isizulu": "ukuhlela kokukabili",
+    "term_isixhosa": "Ukuhlelwa kweBinary",
+    "term_afrikaans": "binêre klassifisering",
+    "definition": {
+      "english": "A type of classification task that predicts one of two mutually exclusive classes: the positive class and the negative class. For example, a model that determines whether email messages are spam (the positive class) or not spam (the negative class).",
+      "isizulu": "Uhlobo lomsebenzi wokuhlukanisa ngokwamazinga oluqagela izinga elilodwa noma amabili akhethekile: amazinga okuhle kanye namazinga okubi. Isibonelo, uhlelo olunquma ukuthi ingabe imiyalelo yama-imeyli iwugaxekile (izinga lokuhle) noma akusiwo ugaxekile (izinga lokubi).",
+      "isixhosa": "Uhlobo lomsebenzi wokuhlelwa oqikelela enye yeeklasi ezimbini ezizimeleyo: udidi oluhle kunye nodidi olubi. Umzekelo, imodeli emisela ukuba imiyalezo yeimeyile isispem (iklasi elungileyo) okanye ayisiso (udidi olubi).",
+      "afrikaans": "’n Tipe klassifiseringtaak wat een of twee onverenigbare klassifiserings voorspel: die positiewe klas en die negatiewe klas. Byvoorbeeld, ’n model wat bepaal of ’n e-posboodskap gemorspos is (die positiewe klas) of nie gemorspos is nie (die negatiewe klas)."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 55,
+    "term_key": "black_box_ai",
+    "term_english": "Black Box AI",
+    "term_isizulu": "Ubuhlakani Obakhiwe obungeqondwe abantu",
+    "term_isixhosa": "Ibhokisi yeAI eMnyama",
+    "term_afrikaans": "swartboks-KI",
+    "definition": {
+      "english": "A term used to describe artificial intelligence systems whose internal workings and decision-making processes are opaque or not easily understandable to humans.",
+      "isizulu": "Itemu elisetshenziselwa ukuchaza ubuchwepheshe obusebenza ngokungasikho okwemvelo ezinezindlela zokusebenza zangaphakathi kanye nokuthatha izinqumo ezingacacile noma ezingaqondwa abantu kabula.",
+      "isixhosa": "Ibinzana elisetyenziselwa ukuchaza iinkqubo zobukrelekrele obenziweyo apho iindlela zangaphakathi zokusebenza kwazo neenkqubo zazo zokwenza izigqibo zingacacanga okanye zingaqondwa lula ngabantu.",
+      "afrikaans": "’n Term wat gebruik word om KI-stelsels te beskryf waarvan die interne bewerkinge en besluitnemingprosesse ondeursigtig is en nie maklik deur mense verstaan kan word nie."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 56,
+    "term_key": "data_minimization",
+    "term_english": "Data minimization",
+    "term_isizulu": "Ukunciphisa imininingo",
+    "term_isixhosa": "unciphisozinkcukacha",
+    "term_afrikaans": "dataminimalisering",
+    "definition": {
+      "english": "Data minimization is the principle of collecting, processing and storing only the necessary amount of personal information required for a specific purpose.",
+      "isizulu": "Ukunciphisa imininingwane kuyinqubo yokuqoqa, ukulungisa nokugcina isibalo esidingekayo solwazi lomuntu siqu oludingeka ngokwenhloso ebaluliwe.",
+      "isixhosa": "Ukunciphisa idatha ngumgaqo wokuqokelela, ukuprosesa nokugcina kuphela isixa esifunekayo senkcazelo yomntu efunekayo ngenjongo ethile.",
+      "afrikaans": "Dataminimalisering is die prinsiep waarin net die persoonlike inligting wat vir ’n spesifieke doel nodig is, ingesamel, verwerk en geberg word."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 57,
+    "term_key": "debiasing",
+    "term_english": "Debiasing",
+    "term_isizulu": "Ukuchezuka kokujwayelekile",
+    "term_isixhosa": "Ukunciphisa ukuthatha icala",
+    "term_afrikaans": "vooroordeelverwydering",
+    "definition": {
+      "english": "Debiasing is the reduction of bias, particularly with respect to judgment and decision making. Biased judgment and decision making is that which systematically deviates from the prescriptions of objective standards such as facts, logic, and rational behavior or prescriptive norms.",
+      "isizulu": "Ukususa ukuchema kuwukunciphsa ukuchema, ikakhulukazi maqondana nokwahlulela kanye nokuthatha izinqumo. Ukwahlulela ngokungachemi kanye nokuthatha izinqumo kuyilokho okuchezuka ngokohlelo oluthile kulokho okumisiwe emigomweni yezimpokophelo njengamaqiniso, okuqondakalayo, kanye nokuziphatha ngokufanele noma izindlela ezimisiwe.",
+      "isixhosa": "Ukunciphisa ukuthatha icala kukunciphisa umkhethe, ngakumbi ngokubhekisele kwisigwebo nokwenza izigqibo. Isigwebo nokwenziwa kwezigqibo okunomkhethe kukusuka ngokucwangcisiweyo kwimimiselo yemigangatho yenjongo efana neenyani, ingqiqo, nokuziphatha okunengqiqo okanye imigaqo emiselweyo.",
+      "afrikaans": "Vooroordeelverwydering is die vermindering van bevooroordeling, spesifiek met betrekking tot opinies en besluitneming. Bevooroordeelde opinies en besluitneming is dít wat stelselmatig afwyk van die voorgeskrewe objektiewe standaarde, soos feite, logikia en rasionele optrede of voorgeskrewe norme."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 58,
+    "term_key": "differential_privacy",
+    "term_english": "Differential Privacy",
+    "term_isizulu": "Ubumfihlo Obuvikelayo",
+    "term_isixhosa": "Ukugcinwa kuyimfihlo kokwahlukileyo",
+    "term_afrikaans": "differensiële privaatheid",
+    "definition": {
+      "english": "Differential privacy (DP) is a mathematically rigorous framework for releasing statistical information about datasets while protecting the privacy of individual data subjects. It enables a data holder to share aggregate patterns of the group while limiting information that is leaked about specific individuals.",
+      "isizulu": "Inqubomogomo yokwahlukanisa (i-DP) iwuhlelo olunzulu lwezibalo lokukhipha ulwazi lwezibalo ngohlu lwemininingwane kube kuvikelwa imininingwane eyimfihlo yabantu abathile. Yenza umnikazi wemininingwane akwazi ukwabelana ngamaphethini ngokwezibalo ebe enciphisa ulwazi oluputshukayo ngabantu abathile.",
+      "isixhosa": "Ukugcinwa kokwahlukileyo kuyimfihlo (iDP) sisikhokelo semathematika esingqongqo sokukhupha inkcazelo yeenkcukacha manani ngeeseti zedatha ngelixa kukhusela ubumfihlo bedatha yento nganye. Kuvumela umnini wedatha ukuba abelane ngeepateni ezidityanisiweyo zeqela ngelixa enciphisa inkcazelo evuzisiweyo ngabantu abathile.",
+      "afrikaans": "Differensiële privaatheid (DP) is ’n wiskundige, strawwe raamwerk vir die vrystelling van statistiese inligting oor datastelle, terwyl die privaatheid van individuele data-onderwerpe beskerm word. Dit maak dat ’n datahouer aggregaatpatrone van die groep kan deel en terselfde tyd die inligting kan beperk wat deursyfer oor die spesifieke individue."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 59,
+    "term_key": "edge_computing",
+    "term_english": "Edge Computing",
+    "term_isizulu": "Ucubungulokusondeza",
+    "term_isixhosa": "Usondezomphethelweni ngekhompuyutha",
+    "term_afrikaans": "periferale berekening",
+    "definition": {
+      "english": "Edge computing is a distributed computing model that brings computation and data storage closer to the sources of data. Edge is about processing data closer to where it's being generated, enabling processing at greater speeds and volumes, leading to greater action-led results in real time.",
+      "isizulu": "Ucubungulokuzondeza lwukudlulisela uhlelo locwaningo lwamakhompyutha olusondeza ucwaningo nokugcinwa kolwazi ndawonye nemithombo yemininingwane. Ucubungulokusondeza lumayelana nokulungisa imininingwane ibe iseduze kwalapho ikhiqizwe khona, okwenza ukulungiswa kwayo kusheshe futhi ibe miningi, okuholela emiphumeleni ebanzi ngesikhathi sangempela.",
+      "isixhosa": "Ukusetyenziswa kwekhompyutha emphethelweni yimodeli yekhompyutha esasazwayo ezisa ukusetyenziswa kwekhompyutha nokugcinwa kwedatha kufutshane nemithombo yedatha. Emphethelweni umalunga nokusetyenzwa kwedatha kufutshane nalapho yenziwa khona, ivumela ukuproseswa ngezantya ezinkulu nemithamo, ekhokelela kwiziphumo ezinkulu ezikhokelwa yintshukumo ngexesha lokwenyani.",
+      "afrikaans": "Periferale berekening is ’n verspreide berekeningmodel wat berekeninge en databerging nader aan databronne bring. Periferaal behels dat data geprosesseer word nader aan waar dit gegenereer word. Dit maak dit moontlik om teen hoër spoed en groter volumes data te prosesseer, en daardeur intyds beter handelinggedrewe resultate te kry."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 60,
+    "term_key": "false_negative",
+    "term_english": "False negative",
+    "term_isizulu": "Iphutha okungelona",
+    "term_isixhosa": "Inegethivu engeyonyani",
+    "term_afrikaans": "vals negatief",
+    "definition": {
+      "english": "A result that indicates a given condition does not exist when it does. This means the algorithm generates a negative result when it should have been positive. A false negative could result in a cancerous region being overlooked, leading to a delayed diagnosis and treatment.",
+      "isizulu": "Umphumela oveza ukuthi isimo esithile asikho sibe sikhona. Lokhu kusho ukuthi i-algorithm ikhiqiza umphumela omubi kube kumele ikhiphe omuhle. Umphumelakukhohlisa ungadala ukuthi indawo enomdlavuza inganakwa, okuholela ekuphuzeni kokutholakala nokwelashwa kwesifo.",
+      "isixhosa": "Isiphumo esibonisa ukuba imeko echaziweyo ayikho kodwa ibe ikhona. Oku kuthetha ukuba ialgorithm ivelisa iziphumo ezinegethivu xa bekufanele ukuba ziphozithivu. Inegethivu engoyonyani inokukhokelela ekubeni ummandla onomhlaza ungahoywa, nto leyo ekhokelela kuxilongo nonyango olulibazisekileyo.",
+      "afrikaans": "’n Uitslag wat aandui dat ’n gegewe kondisie nie bestaan nie terwyl dit wel bestaan. Dit beteken dat die algoritme ’n negatiewe resultaat genereer wanneer dit ’n positiewe een moes genereer. Byvoorbeeld, ’n vals negatief kan veroorsaak dat ’n kankeragtige area nie raakgesien word nie, wat kan lei tot vertraagde diagnose en behandeling."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 61,
+    "term_key": "false_positive",
+    "term_english": "False positive",
+    "term_isizulu": "Iphutha okuyilo",
+    "term_isixhosa": "Iphozithivu engeyonyani",
+    "term_afrikaans": "vals positief",
+    "definition": {
+      "english": "A result that indicates a given condition does exist when it does not. For instance, in a medical imaging scenario, a false positive might lead to a healthy region being flagged as cancerous, potentially causing unnecessary concern and medical procedures for the patient.",
+      "isizulu": "Umphumela oveza ukuthi isimo esibaluliwe sikhona sibe singekho. Isibonelo, lapho kuskenwa umzimba ukuze welashwe, umphumela wokuhle oyinkohliso ungaholela ekutheni indawo ephilile kuthiwe inomdlavuza, okungadala ukukhathazeka kanye nequbo yokwelashwa kwesidingo kungenasidingo.",
+      "isixhosa": "Isiphumo esibonisa ukuba imeko echaziweyo ikhona kodwa ibe ingekho. Umzekelo, kwimeko yomfanekiso wezonyango, iphozithivu ongeyonyani unokukhokelela ekubeni ummandla osempilweni kuthiwe unomhlaza, nto leyo enokubangela inkxalabo neenkqubo zonyango ezingeyomfuneko kwisigulana.",
+      "afrikaans": "’n Uitslag wat aandui dat ’n gegewe kondisie bestaan terwyl dit nie bestaan nie. Byvoorbeeld, in ’n mediesebeeldscenario kan ’n vals positief veroorsaak dat ’n gesonde area gevlag word as kankeragtig, wat onnodige bekommernis en mediese prosedures vir die pasient kan veroorsaak."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 62,
+    "term_key": "federated_learning",
+    "term_english": "Federated Learning",
+    "term_isizulu": "Ukuthuthukisa ubuchwepheshe",
+    "term_isixhosa": "Ukufunda okudityanisiweyo",
+    "term_afrikaans": "gefedereerde leer",
+    "definition": {
+      "english": "A distributed machine learning approach that trains machine learning models using decentralized examples residing on devices such as smartphones. In federated learning, a subset of devices downloads the current model from a central coordinating server. The devices use the examples stored on the devices to make improvements to the model. The devices then upload the model improvements (but not the training examples) to the coordinating server, where they are aggregated with other updates to yield an improved global model.",
+      "isizulu": "Indlela yokufunda ngomshini edluliswayo eqeqesha izinhlelo zokufunda ngemishini kusetshenziswa izibonelo eziqeqelwe ndawonye kumadivayisi anjengamasamthifoni. Lapho kufundwa ngokubuchwepheshe, uhlu lwamadivayisi akhethiwe adawuniloda uhlelo olukhona ngokususela kuseva edidiyele eqoqele konke ndawonye. Amadivayisi asebenzisa izibonelo ezigcinwe kumadivayisi ukuthuthukisa uhlelo. Amadivayisi abe esefaka okuthuthukisiwe ohlelweni (kodwa hhayi isibonelo zokuqeqesha) kuseva edidiyelayo, lapho ikalwe khona nokunye ukuthuthukisa ukuze kuphume uhlelo oluthuthukisiwe lomhlaba jikelele.",
+      "isixhosa": "Indlela yokufunda koomatshini esasazwayo eqeqesha iimodeli zokufunda ngoomatshini kusetyenziswa imizekelo ebekiweyo ehlala kwizixhobo ezinjengeesmartphone. Kwimfundo edibeneyo, iseti engezantsi yezixhobo ikhuphela imodeli yangoku kwiseva ephakathi yokulungelelanisa. Izixhobo zisebenzisa imizekelo egcinwe kwizixhobo ukuze kuphuculwe imodeli. Emva koko izixhobo zifaka ukuphuculwa kwemodeli (kodwa kungekhona imizekelo yoqeqesho) kwiseva yokulungelelanisa, apho zidityaniswe nolunye uhlaziyo ukuvelisa imodeli ephuculweyo yehlabathi.",
+      "afrikaans": "’n Verspreide masjienleerbenadering wat masjienleermodelle oplei met gedesentraliseerde voorbeelde wat op toestelle soos slimfone gestoor is. In gefedereerde leer laai ’n substel toestelle die huidige model van ’n sentrale, koördineringbediener af. Die toestelle gebruik die voorbeelde wat op die toestelle gestoor is om verbeteringe aan die model te maak. Die toestelle laai dan die modelverbeteringe op (maar nie die opleidingvoorbeelde nie) na die koördineringbediener toe, waar dit alles saam met ander opdaterings saamgevoeg word om ’n verbeterde algehele model te lewer."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 63,
+    "term_key": "feedback_loop",
+    "term_english": "Feedback Loop",
+    "term_isizulu": "Iwuku Lezimvo",
+    "term_isixhosa": "Iluphu yengxelo",
+    "term_afrikaans": "terugvoerkring",
+    "definition": {
+      "english": "Feedback occurs when outputs of a system are routed back as inputs as part of a chain of cause-and-effect that forms a circuit or loop. The system can then be said to feed back into itself. For example, if the AI system is a chatbot, it might receive feedback from users on how well it is able to understand and respond to their queries. The AI system then uses this feedback to adjust its algorithms and improve its performance.",
+      "isizulu": "Ukuthola izimvo kwenzeka lapho okufakiwe ohlelweni kubuyiselwa njengezimvo njengengxenye yochungechunge lokwenzekile nomphumela olwakha isekhethi noma iwuku. Uhlelo lungathathwa ngokuthu luyizimvo ngokwalo. Isibonelo, uma uhlelo lwe-AI luyichatbot, lungase luthola izimvo ezivela kubasebenzisi ngokuthi lukwazi kangakanani ukuqonda nokuphendula imibuzo yalo. Uhlelo lwe-AI lube selusebenzisa lezi zimvo ukuchibiyela ama-algorithm futhi kuthuthukiswe ukusebenza kwawo.",
+      "isixhosa": "Ingxelo yenzeka xa iziphumo zenkqubo zibuyiselwa umva njengenxalenye yekhonkco lesizathu nesiphumo esenza isekethe okanye iluphu. Ngoko kunokuthiwa inkqubo ibuyela kuyo ngokwayo. Umzekelo, ukuba inkqubo ye-AI yi-chatbot, inokufumana impendulo kubasebenzisi malunga nokuba ikwazi kangakanani ukuqonda nokuphendula imibuzo yabo. Emva koko, inkqubo yeAI isebenzisa le ngxelo ukulungisa iialgorithm zayo nokuphucula ukusebenza kwayo.",
+      "afrikaans": "Terugvoering vind plaas wanneer ’n stelsel se uitsette terugherlei word as insette as deel van ’n oorsaak-en-gevolgkettingverloop wat dan ’n kring of lusloop veroorsaak. Daar kan dus gesê word dat die stelsel in ditself in terug voer. Byvoorbeeld, as die KI-stelsel ’n kletsbot is, kan dit dalk terugvoer kry vannaf gebruikers oor hoe goed dit hul navrae kan verstaan en daarop reageer. Die KI-stelsel gebruik dan hierdie terugvoer om sy algoritmes aan te pas en sy werkverrigting te verbeter."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 64,
+    "term_key": "hyperparameter",
+    "term_english": "Hyperparameter",
+    "term_isizulu": "Ilungiselelakuqeqesha",
+    "term_isixhosa": "Ihyperparameter",
+    "term_afrikaans": "hiperparameter",
+    "definition": {
+      "english": "The variables that you or a hyperparameter tuning service adjust during successive runs of training a model. For example, learning rate is a hyperparameter. You could set the learning rate to 0.01 before one training session. If you determine that 0.01 is too high, you could perhaps set the learning rate to 0.003 for the next training session.",
+      "isizulu": "Izakhi ezisetshenziswa nguwe noma ihyperparameter ngasikhathi lapho uqeqesha uhlelo nempumelelo, Isibonelo, izinga lokufunda liyihyperparameter. Ungahlela izinga lokufunda libe u-0.01 ngaphambi kwesikhathi sokufundisa esisodwa. Uma unquma ukuthi u-0.01 uphezulu kakhulu, ungase umise izinga lokufunda ku-0.003 esikhathini sokuqeqesha esilandelayo.",
+      "isixhosa": "Izinto eziguquguqukayo ozihlengahlengisa ngokwakho okanye yinkonzo yehyperparameter tuning ngexesha loqeqesho olulandelelanayo lwemodeli. Umzekelo, izinga lokufunda yi-hyperparameter. Unokuseta ireyithi yokufunda ibe yi-0.01 phambi kweseshoni yoqeqesho enye. Ukuba ufumanisa ukuba u-0.01 uphezulu kakhulu, usenokuseta ireyithi yokufunda ibe ngu-0.003 kwiseshoni yoqeqesho elandelayo.",
+      "afrikaans": "Die veranderlikes wat jy of ’n hipergrensinstellingdiens aanpas tydens agtereenvolgende opleidingsessies van ’n model. Byvoorbeeld, leerkoers is ’n hipergrens. Jy kan die leerkoers op 0.01 stel voor een opleidingsessie. As jy bepaal dat 0.01 te hoog is, kan jy die leerkoers dan dalk na 0.003 toe stel vir die volgende opleidingsessie."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 65,
+    "term_key": "image_recognition",
+    "term_english": "Image recognition",
+    "term_isizulu": "Ukubona isithombe",
+    "term_isixhosa": "Ukuqondwa komfanekiso",
+    "term_afrikaans": "beeldherkenning",
+    "definition": {
+      "english": "Also known as image classification, is a process that classifies object(s), pattern(s), or concept(s) in an image.",
+      "isizulu": "Kubuye kwaziwe ngokuthi uhlelo lokubeka izithombe ngokwamazinga, inqubo ebeka izinto, amaphethini, noma imiqondo ngokwamazinga esithonjeni.",
+      "isixhosa": "Ikwaziwa njengohlelo lomfanekiso, yinkqubo ehlela into (izinto), ipatheni (iipatheni), okanye inkalo (iinkalo) kumfanekiso.",
+      "afrikaans": "Ook bekend as prentklassifisering. Dit is ’n proses wat voorwerp(e), patroon(e), of konsep(te) in ’n prent klassifiseer."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 66,
+    "term_key": "intelligent_agent_ia",
+    "term_english": "Intelligent agent (IA)",
+    "term_isizulu": "Isimeleli esikhaliphile",
+    "term_isixhosa": "Iarhente yobukrelekrele (IA)",
+    "term_afrikaans": "intelligente agent (IA)",
+    "definition": {
+      "english": "An agent that perceives its environment, takes actions autonomously in order to achieve goals, and may improve its performance with learning or acquiring knowledge. An intelligent agent may be simple or complex e.g. a thermostat, a human being...",
+      "isizulu": "Isimeleli esiqonda indawo esikuyo, esithatha isinyathlo ngokuzenzekela ukuze kuveze imogomo, futhi kuthuthukiswe ukusebenza ngokufunda noma ukuthola ulwazi. Isimeleli esikhaliphile singaba lula noma nzulu isib. isiklalizingakushisa, umuntu",
+      "isixhosa": "Iarhente ebona okuyingqongileyo, ithatha amanyathelo ngokuzimeleyo ukuze ifezekise iinjongo, kwaye inokuphucula ukusebenza kwayo ngokufunda okanye ngokufumana ulwazi. Iarhente ekrelekrele isenokuba lula okanye intsonkothe ​​umz. ithermostat, umntu..",
+      "afrikaans": "’n Agent wat sy omgewing waarneem, voer selfstandig handelinge uit om doelwitte te bereik, en kan sy werkverrigting verbeter deur te leer of kennis in te win. ’n Intelligente agent kan eenvoudig of kompleks wees, byvoorbeeld ’n termostaat, ’n mens …"
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 67,
+    "term_key": "memory_leak",
+    "term_english": "Memory leak",
+    "term_isizulu": "Ukuputshuka kolwazi olugciniwe",
+    "term_isixhosa": "Ukuvuza kwememori",
+    "term_afrikaans": "geheuelek",
+    "definition": {
+      "english": "In computer science, a memory leak is a type of resource leak that occurs when a computer program incorrectly manages memory allocations in a way that memory which is no longer needed is not released. It reduces the performance of the computer by reducing the amount of available memory.",
+      "isizulu": "Kwezesayensi yamakhompyutha, ukuputshuka kolwazi kuwuhlobo lokuputshuka kwemithombo okwenzeka lapho uhlelo lwekhompyutha lulawula ukwabiwa kolwazi olugciniwe ngokungafanele ngendlela yokuthi ulwazi olugciniwe olungasadingeki lungakhishwa. Lunciphisa ukusebenza kwekhompyutha ngokunciphisa ubungako bolwazi olugciniwe olukhona.",
+      "isixhosa": "Kwisayensi yekhompyutha, ukuvuza kwememori luhlobo lokuvuza kwezixhobo okwenzekayo xa inkqubo yekhompyutha ilawula ngokungalunganga ukwabiwa kweememori ngendlela yokuba imemori engasadingekiyo ingakhutshwa. Kunciphisa ukusebenza kwekhompyutha ngokunciphisa inani lememori ekhoyo.",
+      "afrikaans": "In rekenaarwetenskap is geheuesyfering ’n tipe hulpbronverlies wat voorkom wanner ’n rekenaarprogram verkeerdelik geheuetoewysing bestuur op só ’n wyse dat geheue wat nie meer benodig word nie, nie vrygestel word nie. Dit verminder die werkverrigting van die rekenaar deur die beskikbare geheue te verminder."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 68,
+    "term_key": "overfitting",
+    "term_english": "Overfitting",
+    "term_isizulu": "Ukuhambisana ngqo",
+    "term_isixhosa": "Ukungalingani okugqithileyo",
+    "term_afrikaans": "oormatige passing",
+    "definition": {
+      "english": "In mathematical modeling, overfitting is \"the production of an analysis that corresponds too closely or exactly to a particular set of data, and may therefore fail to fit to additional data or predict future observations reliably\"",
+      "isizulu": "Ohlelweni lwezibalo, ukuhambisana ngqo \"kuwukukhiqizwa kocwaningo oluhambisana kakhulu noma ngqo nohlu lweminingwane ethile, futhi olungase lwahluleke ukungena kweminye imininingwane noma ukuqagela okuzohlolwa ngokuzayo ngokwethembeka\"",
+      "isixhosa": "Kwimodeli yemathematika, ukulingana ngokugqithisileyo \"kukuveliswa kohlalutyo oluhambelana ngokusondeleyo okanye ngokuthe ngqo kwiseti ethile yedatha, kwaye ke ngoko inokusilela ukulingana nedatha eyongezelelweyo okanye ukuqikelela imigqaliselo yexesha elizayo ngokuthembekileyo\"",
+      "afrikaans": "In wiskundige modelleerwerk is oorpassing “die produsering van ’n ontleding wat te nou of presies ooreenstem met ’n datastel en daarom nie betroubaar by bykomende data kan pas of toekomstige waarnemens kan voorspel nie."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 69,
+    "term_key": "oversampling",
+    "term_english": "Oversampling",
+    "term_isizulu": "Ukusetshenziswa kwamasampula kabusha",
+    "term_isixhosa": "Iisampuli egqithisileyo",
+    "term_afrikaans": "opbalansering",
+    "definition": {
+      "english": "Reusing the examples of a minority class in a class-imbalanced dataset in order to create a more balanced training set.",
+      "isizulu": "Ukusebenzisa kabusha izibonelo ezingeni lokuncane ohlwini lwemininingwane olungalingene ngokufanele ukuze kwakhiwe uhlu lokuqeqesha olulingene.",
+      "isixhosa": "Ukusebenzisa kwakhona imizekelo yeklasi encinci kwiseti yedatha kwiklasi yokungalingani ukwenzela ukudala isethi yoqeqesho olulungeleleneyo.",
+      "afrikaans": "Die hergebruik van voorbeelde van ’n minderheidklas in ’n klasongebalanseerde datastel om sodoende ’n meer gebalanseerde opleidingstel te skep."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 70,
+    "term_key": "precision",
+    "term_english": "Precision",
+    "term_isizulu": "ukuqonda ngqo",
+    "term_isixhosa": "Ukuchana",
+    "term_afrikaans": "presisie",
+    "definition": {
+      "english": "Precision is the fraction of relevant instances among the retrieved instances. It is calculated by dividing relevant retrieved instances with all retrieved instances.\nFor example, a computer program for recognizing dogs (the relevant element) in a digital photograph processes a picture which contains 10 cats and 12 dogs. The program then identifies 8 dogs. Of the eight elements identified as dogs, only 5 actually are dogs (true positives), while the other 3 are cats (false positives). 7 dogs were missed (false negatives), and 7 cats were correctly excluded (true negatives). The program's precision is then 5/8 (true positives / selected elements).",
+      "isizulu": "Ukugqonda ngqo kuyingcosana yezimo ezifanele phakathi kwezimo ezilandiwe. Kubalwa ngokuhlukanisa izimo ezilandiwe ezifanele nazo zonke izimo ezilandiwe.\n Isibonelo, uhlelo lwekhompyutha lokubona izinja (isakhi esifanele) esithombeni sedijithali izinqubo zesithombe eziqukethe amakati ayi-10 nezinja eziyi-12. Uhlelo lube seluhlonza izinja eziyi-8. Ezakhini eziyisishiyagalombili ezihlonzwe njengezinja, zi-5 kuphela eziyizinja (umphumela wokuhle oyiqiniso), kube ezi-3 zingamakati (umphumela wokhlei oyinkohliso) Izinja eziyisi-7 azibonwanga (imiphumela yokubi eyinkohliso), kanye namakati ayisi-7abandakanywe ngokufanele (umphumela wokubi oyiqiniso) Ukuqonda ngqo kohlelo lube seluba ngu-5/8 (imiphumela emihle ngokweqiniso / izakhi ezikhethiwe).",
+      "isixhosa": "Ukuchaneka liqhezu leemeko ezifanelekileyo phakathi kweemeko ezifunyenweyo. Ibalwa ngokwahlula iimeko ezifanelekileyo kwezifunyenweyo nazo zonke iimeko ezifunyenweyo.\n\nUmzekelo, inkqubo yekhompyutha yokuqaphela izinja (into efanelekileyo) kwifoto yedijithali iprosesa umfanekiso oqulethe iikati ezili-10 nezinja eziyi-12. Inkqubo ke iye ichonge izinja ezisi-8. Kwizinto ezisibhozo ezichongwe njengezinja, zi-5 kuphela ezizinja (iiphozithivu zokwenyani), ngelixa ezinye ezi-3 izikati (iiphozithivu ezingeyonyani). Izinja ezisi-7 ziphosiwe (iinegethivu ezingeyonyani), zaze iikati ezisi-7 zangabandakanywa ngokuchanekileyo (iinegethivu eziyinyani). Ukuchaneka kwenkqubo ngu-5/8 (iiphozithivu eziyinyani / izinto ezikhethiweyo).",
+      "afrikaans": "Presisie is die breukdeel van relevante gevalle uit die gerapporteerde gevalle. Dit word uitgewerk deur die relevante gerapporteerde gevalle te deel deur al die gerapporteerde gevalle. Byvoorbeeld, ’n rekenaarprogram wat honde (die relevante element) in digitale foto's identifiseer, prosesseer ’n foto wat 10 katte en 12 honde in het. Die program identifiseer dan 8 honde. Uit die 8 elemente wat as honde geïdentifiseer is, is net 5 regtig honde (werklike positief) , terwyl 3 katte is (vals positief). 7 honde is misgekyk (vals negatief) en 7 katte is korrek uitgesluit (werklike negatief). Die program se presisie is dan 5/8 (werklike positiewe / gerapporteerde elemente)."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 71,
+    "term_key": "predictive_analytics",
+    "term_english": "Predictive analytics",
+    "term_isizulu": "Ucubungulo oluqagelayo",
+    "term_isixhosa": "Uhlalutyo oluqikelelayo",
+    "term_afrikaans": "voorspelontleding",
+    "definition": {
+      "english": "Predictive analytics is a form of analytics that uses machine learning or technology to predict what will happen in a specific time frame based on historical data and patterns.",
+      "isizulu": "Ucubungulo oluqagelayo wuhlobo lwezibalo olusebenzisa ukufunda ngemishini noma ubuchwepheshe ukuqagela okuzokwenzeka esikhathi esithile esimisiwe kususelwa kumininingwane esemlandweni kanye namaphethini.",
+      "isixhosa": "Uhlalutyo lokuqikelela luhlobo lohlalutyo olusebenzisa ukufundwa koomatshini okanye iteknoloji ukuze kuqikelelwe oko kuza kwenzeka kwixesha elithile ngokusekelwe kwidatha yembali neepatheni.",
+      "afrikaans": "Voorspelontleding is ’n vorm van ontleding wat masjienleer of tegnologie gebruik om volgens historiese data en patrone te voorspel wat in ’n spesifieke tydperk sal gebeur."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 72,
+    "term_key": "privacy_impact_assessment_pia",
+    "term_english": "Privacy Impact Assessment (PIA)",
+    "term_isizulu": "Ukuhlola Umthelela Wobumfihlo",
+    "term_isixhosa": "UVavanyo lweMpembelelo yoBumfihlo (iPIA)",
+    "term_afrikaans": "privaatheidimpakassessering (PIA)",
+    "definition": {
+      "english": "A Privacy Impact Assessment (PIA) is a process which assists organizations in identifying and managing the privacy risks arising from new projects, initiatives, systems, processes, strategies, policies, business relationships etc.",
+      "isizulu": "Ukuhlola Umthelela Wobumfihlo (i-PAIA) kuyinqubo esiza izinhlangano ekuhlonzeni nasekuphatheni ingcuphe yobumfihlo evela kumaphrojekthi amasha, izinhlelo kanye nezinqubo, amaqhingasu, izinqubomgomo, ubudlelwano bebhizinisi njl.",
+      "isixhosa": "Uvavanyo Lwempembelelo Yobumfihlo (PIA) yinkqubo enceda imibutho ekuchongeni nasekulawuleni imingcipheko yobumfihlo evela kwiiprojekthi ezintsha, izinto ezintsha, iisistim, iinkqubo, izicwangciso, iipolisi, ubudlelwane boshishino njl.njl.",
+      "afrikaans": "’n Privaatheidimpakassessering (PIA) is ’n proses wat organisasies help om die privaatheidrisiko's te identifiseer en te bestuur wat kan voortspruit uit nuwe projekte, innisiatiewe, stelsels, prosesse, strategieë, beleide, besigheidsverhoudings ens."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 73,
+    "term_key": "prompt_injection",
+    "term_english": "Prompt injection",
+    "term_isizulu": "Ukufaka imiyalelo",
+    "term_isixhosa": "Utofomyalelo",
+    "term_afrikaans": "instruksieteksinvoeging",
+    "definition": {
+      "english": "An attack that manipulates a large language model (LLM) by injecting malicious inputs designed to alter the model’s output. This type of cyber-attack exploits the way LLMs process and generate text based on input prompts. By inserting carefully crafted text, an attacker can trick the model into producing unauthorized content, accessing restricted data, or executing specific actions.",
+      "isizulu": "Ukuhlasela okusebenzisa izinhlelo zolimi ezinkulu (ama-LLM) ngokufaka okumoshayo okwakhele ukuphazamisa umphumela wohlelo. Lolu hlobo lokuhlasela nge-inthanethi kuxhaphaza indlela ama-LLM alungisa futhi akhiqize ngayo izibizelo zokufakwayo. Ngokufaka ngokucophelela umbhalo obunjiwe, umhlaseli angadida uhlelo ukuze lukhiqize ulwazi olungagunyazwanga, lufinyelele emininingwaneni evinjelwe, noma lusebenise imiyalelo emisiwe.",
+      "isixhosa": "Uhlaselo olusebenzisa imodeli yolwimi olukhulu (LLM) ngokutofa igalelo elibi eliyilelwe ukuguqula imveliso yemodeli. Olu hlobo lohlaselo lwecyber lusebenzisa indlela iiLLM eziprosesa zize zivelise ngayo itekisi ngosekelwe kumyalelo ofakiweyo. Ngokufaka itekisi eyenziwe ngobuchule, umhlaseli unokukhohlisa imodeli ukuba ivelise ikhontenti engagunyaziswanga, ifikelele kwidatha ethintelweyo, okanye ukwenza izenzo ezithile.",
+      "afrikaans": "’n Aanval wat ’n groottaalmodel (GTM) manipuleer deur kwaadwillige invoere in te voeg wat ontwerp is om die model se uitset te verander. Hierdie soort kuberaanval byt die manier uit waarop GTM'e teks met invoerporboodskappe prosesseer en genereer. Deur fyn saamgestelde teks in te voeg, kan ’n aanvaller die model flous om dit ongoedgekeurde inhoud te laat produseer, toegang te kry tot beperkte data, of om spesifieke handelinge uit te voer."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 74,
+    "term_key": "pseudonymization",
+    "term_english": "Pseudonymization",
+    "term_isizulu": "Ukuzivezambumbulu",
+    "term_isixhosa": "Ukufaka amagama angengawo",
+    "term_afrikaans": "pseudonimisering",
+    "definition": {
+      "english": "Pseudonymization is a data management and de-identification procedure by which personally identifiable information fields within a data record are replaced by one or more artificial identifiers, or pseudonyms.",
+      "isizulu": "Ufihlomagama luwukuphathwa kwemininingwane nokususa imininingwane yokuhloza lapho izikhala zolwazi oluhlonzekayo lomuntu siqu kurekhodi lemininingwane lushintshwa kufakwe izindlela zokuhlonza ezingasizo ezempela, noma amagama aqanjiwe.",
+      "isixhosa": "Ukufaka amagama angengawo lulawulo lwedatha nenkqubo yokuyekisa ukuchongwa apho iindawo zenkcazelo echonga umntu kwirekhodi yedatha zithathelwe indawo sisichongi esenziweyo esinye okanye ngaphezulu, okanye amagama angengawo.",
+      "afrikaans": "Pseudonimisering is ’n databestuur- en deïdentifiseringprosedure waarmee velde met persoonlik identifiseerbare inligting binne datarekords deur een of meer kunsmatige identifiseerders, of pseudonieme, vervang word."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 75,
+    "term_key": "recall",
+    "term_english": "Recall",
+    "term_isizulu": "Isibuyiseli",
+    "term_isixhosa": "Ukukhumbula",
+    "term_afrikaans": "volledigheid",
+    "definition": {
+      "english": "Recall is the fraction of relevant instances that were retrieved. It is calculated by dividing relevant retrieved instances with all relevant instances. \nFor example, a computer program for recognizing dogs (the relevant element) in a digital photograph processes a picture which contains 10 cats and 12 dogs. The program then identifies 8 dogs. Of the eight elements identified as dogs, only 5 actually are dogs (true positives), while the other 3 are cats (false positives). 7 dogs were missed (false negatives), and 7 cats were correctly excluded (true negatives). The program's recall is 5/12 (true positives / relevant elements).",
+      "isizulu": "Ukubuyisa kuyingcosana yezimo ezifanele ezilandiwe. Kubalwa ngokuhlukanisa izimo ezilandiwe ezifanele nazo zonke izimo ezifanele. \n Isibonelo, uhlelo lwekhompyutha lokubona izinja (isakhi esifanele) esithombeni sedijithali izinqubo zesithombe eziqukethe amakati ayi-10 nezinja eziyi-12. Uhlelo lube seluhlonza izinja eziyi-8. Ezakhini eziyisishiyagalombili ezihlonzwe njengezinja, zi-5 kuphela eziyizinja (umphumela wokuhle oyiqiniso), kube ezi-3 zingamakati (umphumela wokhlei oyinkohliso) Izinja eziyisi-7 azibonwanga (imiphumela yokubi eyinkohliso), kanye namakati ayisi-7abandakanywe ngokufanele (umphumela wokubi oyiqiniso) Ukukhumbula kohlelo kube ngu-5/12 (imiphumela emihle ngokweqiniso / izakhi ezifanele).",
+      "isixhosa": "Ukukhumbula liqhezu leemeko ezifanelekileyo eziye zafunyanwa. Kubalwa ngokwahlula iimeko ezifanelekileyo kwezifunyenweyo nazo zonke iimeko ezifanelekileyo. \nUmzekelo, inkqubo yekhompyutha yokuqaphela izinja (into efanelekileyo) kwifoto yedijithali iprosesa umfanekiso oqulethe iikati ezili-10 nezinja eziyi-12. Inkqubo ke iye ichonge izinja ezisi-8. Kwizinto ezisibhozo ezichongwe njengezinja, zi-5 kuphela ezizinja (iiphozithivu zokwenyani), ngelixa ezinye ezi-3 izikati (iiphozithivu ezingeyonyani). Izinja ezisi-7 ziphosiwe (iinegethivu ezingeyonyani), zaze iikati ezisi-7 zangabandakanywa ngokuchanekileyo (iinegethivu eziyinyani). Ukukhumbula kwenkqubo ngu-5/12 (iiphozithivu eziyinyani / izinto ezifanelekileyo).",
+      "afrikaans": "Volledigheid is die breukdeel van relevante gevalle wat gerapporteer is. Dit word uitgewerk deur die relevante gerapporteerde gevalle te deel deur die totale aantal relevante gevalle. Byvoorbeeld, ’n rekenaarprogram wat honde (die relevante element) in digitale foto's identifiseer, prosesseer ’n foto wat 10 katte en 12 honde in het. Die program identifiseer dan 8 honde. Uit die 8 elemente wat as honde geïdentifiseer is, is net 5 regtig honde (werklike positief) , terwyl 3 katte is (vals positief). 7 honde is misgekyk (vals negatief) en 7 katte is korrek uitgesluit (werklike negatief).  Die program se volledigheid is dan 5/12 (werklike positiewe / relevante elemente)."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 76,
+    "term_key": "reinforcement_learning_from_human_feedback",
+    "term_english": "Reinforcement Learning from human feedback",
+    "term_isizulu": "Ukufunda Ukuthatha Izinqumo ngebuyambiko elivela kubantu",
+    "term_isixhosa": "Ukufunda okukhuthazwa yingxelo yabantu",
+    "term_afrikaans": "versterkingleer uit menslike terugvoer",
+    "definition": {
+      "english": "In machine learning, reinforcement learning from human feedback (RLHF) is a technique to align an intelligent agent with human preferences. It involves training a reward model to represent preferences, which can then be used to train other models through reinforcement learning.",
+      "isizulu": "Ekufundeni kwemishini, ukufunda kokugcizelela okususelwa ezimvweni zabantu (i-RLHF) kuyindlela yokuqondanisa isimeleli esikhaliphile nalokho okukhethwa abantu. Kubandakanya ukuqeqesha uhlelo lwemiphumela ukuze luveze okukhethwayo, okungasetshenziselwa ukuqeqesha ezinye izindlela zokugcizelela ukufunda.",
+      "isixhosa": "Ekufundweni koomatshini, ukufunda okukhuthazwa yingxelo esuka kubantu (iRLHF) bubuchule bokulungelelanisa iarhente ekrelekrele nezinto ezikhethwa ngabantu. Ibandakanya ukuqeqesha imodeli yokuvuza ukuze imele izinto ezikhethwayo, ezinokuthi zisetyenziselwe ukuqeqesha ezinye iimodeli ngokufunda okukhuthazayo.",
+      "afrikaans": "In masjienleer is verstekleer uit menseterugvoer (VLMT) ’n tegniek om ’n intelligente agent te belyn met mensevoorkeure."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 77,
+    "term_key": "retrieval_augmented_generation",
+    "term_english": "Retrieval augmented generation",
+    "term_isizulu": "ukukhiqiza kokulanda ulwazi",
+    "term_isixhosa": "Ukuvelisa ukufumana okwandisiweyo",
+    "term_afrikaans": "ophaalaangevulde generering",
+    "definition": {
+      "english": "Retrieval augmented generation (RAG) is a type of generative artificial intelligence that has information retrieval capabilities. It modifies interactions with a large language model (LLM) so that the model responds to user queries with reference to a specified set of documents, using this information in preference to information drawn from its own vast, static training data. This allows LLMs to use domain-specific and/or updated information.",
+      "isizulu": "Ukukhiqiza kokulnadna ulwazi (i-RAG) kuwuhlobo lobuchwepheshe obusebenza ngokungasikho okwemvelo obukhiqizayo olukwazi ukulanda ulwazi. Lulungisa ukuxhumana kwezinhlelo zolimi ezinkulu (ama-LLM) ukuze izinhlelo ziphendule imibuzo yomsebenzisi zisusela ulwazi ohlwini lwemibhalo, zisebenzisa lolu lwazi kunokukhetha ulwazi oluthathwe emininingwaneni yalo yokuqeqesha ebanzi ngemile. Lokhu kwenza ukuthi ama-LLM akwazi ukusebnezisa ulwazi oluqondene nomkhakha othile kanye/noma olubuyekeziwe.",
+      "isixhosa": "Ukuvelisa ukufumana okwandisiweyo (iRAG) luhlobo lobukrelekrele obenziweyo obuvelisayo obunesakhono sokufumana inkcazelo. Ilungisa unxibelelwano nemodeli yolwimi olukhulu (LLM) ukuze imodeli iphendule imibuzo yabasebenzisi ngokubhekisele kuluhlu oluthile lwamaxwebhu, isebenzisa le nkcazelo ngokukhetha inkcazelo ethathwe kwidatha yayo enkulu, engatshintshiyo yoqeqesho. Oku kuvumela iiLLM ukuba zisebenzise idomeyini ekhethekileyo kunye/okanye inkcazelo ehlaziyiweyo.",
+      "afrikaans": "Aanvullendeophaalgenerering (AOG) is ’n tipe generatiewe kunsmatige intelligensie wat inligtingophaalvermoëns het. Dit verander interaksies met ’n groottaalmodel (GTM) sodat die model reageer op navrae met verwysing na ’n gespesifiseerde stel dokumente en hierdie inligting met voorkeur gebruik in plaas van inligting wat dit vanuit sy eie wye, onveranderde opleidingdata trek. Dit maak dat die GTM domeinspesifieke en/of opgedateerde inligting kan gebruik."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 78,
+    "term_key": "robustness",
+    "term_english": "Robustness",
+    "term_isizulu": "Ubuqatha",
+    "term_isixhosa": "Ukomelela",
+    "term_afrikaans": "robuustheid",
+    "definition": {
+      "english": "In computer science, robustness is the ability of a computer system to cope with errors during execution and cope with erroneous input. It is tested using techniques such as fuzz testing (an automated software testing technique that involves providing invalid, unexpected, or random data as inputs to a computer program. The program is then monitored for exceptions such as crashes or potential memory leaks.)",
+      "isizulu": "Kwezesayensi yekhompyutha, ukubekeza kungamandla ohlelo lwekhompyutha lokubekezelela amaphutha lapho lusetshenziswa futhi lubekezelele okufakwe ngephutha. Luhlolwa kusetshenziswa izindlela ezinjengokuhlola ngokungaphelele (indlela yokuhlola ngesoftiwe ngokuzenzekela okubandakanya ukuhlinzeka ngemininingwane engasebenzi, engalindelekile, noma engavamile njengokufakwa ohlelweni lwekhompyutha. Uhlelo lube seluqashwa kubhekwe okuphuma eceleni njengokushayisa noma ukuputshuka kolwazi okungase kube khona.)",
+      "isixhosa": "Kwisayensi yekhompyutha, ukomelela kukukwazi kwenkqubo yekhompyutha ukumelana neengxaki ngexesha lokwenziwa nokujongana negalelo elinengxaki. Ivavanywa kusetyenziswa ubuchule obufana novavanyo lokufana (ubuchule bokuvavanya isoftwe ezenzekelayo ebandakanya ukunika idatha engasebenziyo, engalindelekanga, okanye engacwangciswanga njengegalelo kwinkqubo yekhompyutha. Inkqubo iye ibekwe iliso kwizinto ezisecaleni ezifana nokukhresha okanye ukuvuza kwememori okunokubakho.)",
+      "afrikaans": "In rekenaarwetenskap is robuustheid die vermoë van ’n rekenaarstelsel om foute tydens uitvoering en foutiewe invoer te kan hanteer. Dit word getoets met tegnieke soos donstoetse (’n outomatiese sagtewaretoetstegniek waarin ongeldige, onverwagte of lukrake data as invoere vir ’n rekenaarprogram verskaf word. Die program word dan gemonitor vir uitsonderings soos omvalle of moontlike geheuesyferings)."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 79,
+    "term_key": "selftraining",
+    "term_english": "Self-training",
+    "term_isizulu": "Ukuziqeqesha",
+    "term_isixhosa": "Ukuziqeqeshela",
+    "term_afrikaans": "selfopleiding",
+    "definition": {
+      "english": "A variant of self-supervised learning that is particularly useful when all of the following conditions are true:\n- The ratio of unlabeled examples to labeled examples in the dataset is high.\n- This is a classification problem.",
+      "isizulu": "Igatsha lokuzifundela oluwusiza lapho okulandelayo kuyiqiniso:\n - Lokhu kuyinkinga yokubeka ngokwamazinga.",
+      "isixhosa": "Umahluko wokufunda okugadwe ngokuphakathi uluncedo ngakumbi xa zonke ezi meko zilandelayo ziyinyani:\n- Umlinganiselo wemizekelo engabhalwanga kwimizekelo enelebhile kuluhlu lwedatha uphezulu.\n- Le yingxaki yokuhlelwa.",
+      "afrikaans": "’n Variant van self-gekontrolleerde leer wat besonders nuttig is wanneer al die volgende toestannde waar is:\n- Die verhouding van ongeëtiketteerde voorbeelde teenoor geëtiketteerde voorbeelde in die datastel hoog is.\n- Dit ’n klassifiseringprobleem is."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 80,
+    "term_key": "superintelligence",
+    "term_english": "Superintelligence",
+    "term_isizulu": "Ubuhlakani obukhulukazi",
+    "term_isixhosa": "Ubukrelekrele obuphezulu",
+    "term_afrikaans": "superintelligensie",
+    "definition": {
+      "english": "A superintelligence is a hypothetical agent that possesses intelligence surpassing that of the brightest and most gifted human minds.",
+      "isizulu": "Ubuhlakani obukhulukazi buyisimeleli esingasiso esangempela esiqukethe ubuhlakani obudlula abantu abahlakaniphe kakhulu kakhulu.",
+      "isixhosa": "Ubukrelekrele obuphezulu yiarhente ecingelwayo enobukrelekrele obudlula ezona ngqondo ziqaqambileyo nezinesiphiwo zomntu.",
+      "afrikaans": "’n Superintelligensie is ’n hipotetiese agent wat intelligensievermoëns het wat ver bo dié van die slimste en mees begaafde menslike denke is."
+    },
+    "category": "Advanced",
+    "source": "Wikipedia contributors"
+  },
+  {
+    "id": 81,
+    "term_key": "temperature",
+    "term_english": "Temperature",
+    "term_isizulu": "Iqaphasimo",
+    "term_isixhosa": "Ubushushu",
+    "term_afrikaans": "temperatuur",
+    "definition": {
+      "english": "A hyperparameter that controls the degree of randomness of a model's output. Higher temperatures result in more random output, while lower temperatures result in less random output. \nChoosing the best temperature depends on the specific application and the preferred properties of the model's output. For example, you would probably raise the temperature when creating an application that generates creative output. Conversely, you would probably lower the temperature when building a model that classifies images or text in order to improve the model's accuracy and consistency.",
+      "isizulu": "Uhlelo lokulawula ukufunda ngemishini olulawula izinga lokungavami kwemiphumela yohlelo. Umphumela wezinga eliphezulu luwumphumela ongavamile kakhulu, kube umphumela wamadszingakushisa aphansi wumphumela ongavamile kancane. \n Ukukhetha izingakushisa eliphuma phambili kuncike ohlweni olubaluliwe kanye nezakhi ezikhethwayo emphumeleni wohlelo. isibonelo, ungase unyuse izingakushisa uma wakha uhlelo olukhiqiza umphumela wobuciko. Kungenjalo, ungase wehlise izingakushisa lapho wakha uhlelo olubeka izithombe ngokwamazinga ukuze kuthuthukiswe ukunemba nokuhambisana kohlelo.",
+      "isixhosa": "Ihyperparameter elawula iqondo lokungakhethi kwemveliso yemodeli. Amaqondo obushushu aphezulu abangela imveliso engacwangciswanga ngakumbi, ngelixa amaqondo obushushu asezantsi ephumela kwimveliso engacwangciswanga ngokuncinci. \nUkukhetha obona bushushu kuxhomekeke kwiaplikheyshini ethile neempawu ezikhethiweyo zemveliso yemodeli. Umzekelo, unganyusa ubushushu xa usenza iaplikheyshini evelisa imveliso yokuyila. Ngokuchaseneyo, ubuya kuthoba iqondo lobushushu xa usakha imodeli ehlela imifanekiso okanye umbhalo ukuze kuphuculwe ukuchaneka kwemodeli nokuhambelana.",
+      "afrikaans": "’n Hipergrens wat die mate van lukraakheid van ’n model se uitset beheer. Hoër temperature veroorsaak meer lukrake uitsette, terwyl laer temperature minder lukrake uitsette veroorsaak. Om die beste temperatuur te kies hang af van die spesifieke toepassing en die voorkeureienskappe van die model se uitset. Byvoorbeeld, jy sal waarskynlik die temperatuur verhoog wanneer jy ’n toepassing skep wat kreatiewe uitsette genereer. Omgekeerd, sal jy waarskynlik die temperatuur verlaag wanneer jy ’n model bou wat prente of teks klassifiseer om sodoende die model se akkuraatheid en konsekwentheid te verbeter."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 82,
+    "term_key": "true_negative_tn",
+    "term_english": "True negative (TN)",
+    "term_isizulu": "Okungekuhle ngokweqiniso (i-TN)",
+    "term_isixhosa": "Inegethivu eyinyani (TN)",
+    "term_afrikaans": "ware negatief (WN)",
+    "definition": {
+      "english": "An example in which the model correctly predicts the negative class. For example, the model infers that a particular email message is not spam, and that email message really is not spam.",
+      "isizulu": "Isibonelo sokuqagela kohlelo ngokufanele ezingeni lokungekuhle. Isibonelo, uhlelo lusho ukuthi umyalezo we-imeyli othile awusiwo ugaxekile, futhi umyalezo we-imeyli awusiwo ngempela ugaxekile.",
+      "isixhosa": "Umzekelo apho imodeli iqikelela ngokuchanekileyo udidi olunegethivu. Umzekelo, imodeli ichaza ukuba umyalezo othile weimeyile ayisospem, ube loo myalezo weimeyile ungesospem nyhani.",
+      "afrikaans": "’n Voorbeeld waarin die model die negatiewe klas korrek voorspel. Byvoorbeeld, die model lei af dat ’n spesifieke e-posboodskap nie gemorspos is nie, en die e-pos dan werklik nie gemorspos is nie."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 83,
+    "term_key": "true_positive_tp",
+    "term_english": "True positive (TP)",
+    "term_isizulu": "Okuhle ngokweqiniso (i-TP)",
+    "term_isixhosa": "Iphozithivu eyinyani (TP)",
+    "term_afrikaans": "ware positief (WP)",
+    "definition": {
+      "english": "An example in which the model correctly predicts the positive class. For example, the model infers that a particular email message is spam, and that email message really is spam.",
+      "isizulu": "Isibonelo sokuqagela kohlelo ngokufanele ezingeni lokuhle. Isibonelo, uhlelo lusho ukuthi umyalezo we-imeyli othile uwugaxekile, futhi umyalezo we-imeyli ngempela uwugaxekile.",
+      "isixhosa": "Umzekelo apho imodeli iqikelela ngokuchanekileyo udidi oluphozithivu. Umzekelo, imodeli ithi umyalezo othile weimeyile sispem, ibe loo myalezo weimeyile ube usisipem nyhani.",
+      "afrikaans": "’n Voorbeeld waarin die model die positiewe klas korrek voorspel. Byvoorbeeld, die model lei af dat ’n spesifieke e-posboodskap gemorspos is, en die e-pos dan werklik gemorspos is."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 84,
+    "term_key": "underfitting",
+    "term_english": "Underfitting",
+    "term_isizulu": "uhlelo olubuthaka",
+    "term_isixhosa": "Ukungalingani okunganeno",
+    "term_afrikaans": "onderpassing",
+    "definition": {
+      "english": "Producing a model with poor predictive ability because the model hasn't fully captured the complexity of the training data.",
+      "isizulu": "Ukukhiqiza uhlelo olungaqinile kwezokuqagela ngoba uhlelo longakayiqophi imininingwane yokuqeqesha enzulu.",
+      "isixhosa": "Ukuvelisa imodeli enesakhono esilambathayo sokuqikelela ngenxa yokuba imodeli khange ibambe ngokupheleleyo ubunzima bedatha yoqeqesho.",
+      "afrikaans": "Om ’n model te produseer met swak voorspellingvermoë omdat die model nie die kompleksiteit van die opleidingdata ten volle aangeteken het nie."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  },
+  {
+    "id": 85,
+    "term_key": "undersampling",
+    "term_english": "Undersampling",
+    "term_isizulu": "Ukususa amasampula amakhulu",
+    "term_isixhosa": "Isampuli enganeno",
+    "term_afrikaans": "afbalansering",
+    "definition": {
+      "english": "Removing examples from the majority class in a class-imbalanced dataset in order to create a more balanced training set.",
+      "isizulu": "Ukususa izibonelo ezingeni lokukhulu ohlwini lwemininingwane olungalingene ngokufanele ukuze kwakhiwe uhlu lokuqeqesha olulingene.",
+      "isixhosa": "Ukususa imizekelo kwiklasi yesininzi kwiseti yedatha kwiklasi elinganayo ukwenzela ukudala isethi yoqeqesho olulungeleleneyo.",
+      "afrikaans": "Die verwydering van voorbeelde van die meerderheidklas in ’n klasongebalanseerde datastel om sodoende ’n meer gebalanseerde opleidingstel te skep."
+    },
+    "category": "Advanced",
+    "source": "Google"
+  }
+]
